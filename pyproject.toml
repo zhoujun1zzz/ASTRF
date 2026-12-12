@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astrf"
+version = "0.1.0.dev0"
+description = "Anchor-based spatio-temporal reconstruction of RIS cascaded channels"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["torch>=2.6", "numpy>=2.0", "h5py>=3.8"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+plots = ["matplotlib>=3.7"]
+
+[project.scripts]
+astrf = "astrf.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["astrf*", "prist_ris*", "lpan*"]
+
+[tool.setuptools]
+license-files = ["LICENSE", "third_party/LPAN_LICENSE"]
+
+[tool.setuptools.package-data]
+astrf = ["configs/*.json", "configs/training/*.json", "configs/baselines/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

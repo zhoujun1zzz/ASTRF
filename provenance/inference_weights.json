@@ -1,0 +1,134 @@
+{
+  "schema": "astrf.inference_manifest.v1",
+  "weights": [
+    {
+      "file": "ASTRF-D_seed123.pth",
+      "sha256": "2fc9b5660831067d17746e458b47019ae6d260550a530684c1ed111f11cea43a",
+      "variant": "ASTRF-D",
+      "seed": 123,
+      "source_sha256": {
+        "temporal": "396120d1e6f55c44ff04fe5fda6417d56a9fef6a3b64e49d6b58962da5916c5f",
+        "spatial": "d50e7f65c8be0595f76516112e8caaf2aa04b8354328b9ff1c1567da86292f6c"
+      },
+      "ridge_sha256": null,
+      "neural_parameters": 4668416,
+      "original_forward_max_abs_difference": 0.0,
+      "roundtrip_max_abs_difference": 0.0,
+      "validation": "CPU synthetic observations with formal trained weights and fitted Ridge; not dataset NMSE"
+    },
+    {
+      "file": "ASTRF-D_seed456.pth",
+      "sha256": "548a06a62684723e780abec7c50c00c61b1129fbf2b5d84c6a07b956ae0d19a7",
+      "variant": "ASTRF-D",
+      "seed": 456,
+      "source_sha256": {
+        "temporal": "54a5d7872830046aa483ea2667fad0784c627a5698130c2cc52d1b4e90358ae5",
+        "spatial": "584e1faf41e6aed7562ef991f3354246635e90b74287cfa27bcf12699af1db9b"
+      },
+      "ridge_sha256": null,
+      "neural_parameters": 4668416,
+      "original_forward_max_abs_difference": 0.0,
+      "roundtrip_max_abs_difference": 0.0,
+      "validation": "CPU synthetic observations with formal trained weights and fitted Ridge; not dataset NMSE"
+    },
+    {
+      "file": "ASTRF-D_seed789.pth",
+      "sha256": "b82d02c3f639d191dcf0a4469445c7fa9d3b09d563a608c794d0ce8c4eb55464",
+      "variant": "ASTRF-D",
+      "seed": 789,
+      "source_sha256": {
+        "temporal": "d51488455dffc2f7a03f164f59578e545000da2f183d4067d00d759e17b57fbc",
+        "spatial": "8b00186cb529c6a9cc4cb9da82af295773c796bf23f01109c25b5623db0bed60"
+      },
+      "ridge_sha256": null,
+      "neural_parameters": 4668416,
+      "original_forward_max_abs_difference": 0.0,
+      "roundtrip_max_abs_difference": 0.0,
+      "validation": "CPU synthetic observations with formal trained weights and fitted Ridge; not dataset NMSE"
+    },
+    {
+      "file": "ASTRF-P_seed123.pth",
+      "sha256": "832965ebbd60a7f7721762b96b354646c00451304d7baa19858fe36ddbf4e59c",
+      "variant": "ASTRF-P",
+      "seed": 123,
+      "source_sha256": {
+        "temporal": "0c13f5ceb1c84260079f7a501242dfac95901233e84a1ddbda55c95c66a5eaab"
+      },
+      "ridge_sha256": "4519916c249dee3fe8abc2e8b06005234e0278c0c5952c793a6059f7ace8fb95",
+      "neural_parameters": 4668656,
+      "original_forward_max_abs_difference": 0.0,
+      "roundtrip_max_abs_difference": 0.0,
+      "validation": "CPU synthetic observations with formal trained weights and fitted Ridge; not dataset NMSE"
+    },
+    {
+      "file": "ASTRF-P_seed456.pth",
+      "sha256": "e88a8a865ab5ab1db691cc6d4ab673e5a50b51c57ca17e4fb37a6422cc2125b9",
+      "variant": "ASTRF-P",
+      "seed": 456,
+      "source_sha256": {
+        "temporal": "444f94288c5fcc403e14c2a5ddbe309e01bf0684ed6bad44583b902a28caa8ec"
+      },
+      "ridge_sha256": "4519916c249dee3fe8abc2e8b06005234e0278c0c5952c793a6059f7ace8fb95",
+      "neural_parameters": 4668656,
+      "original_forward_max_abs_difference": 0.0,
+      "roundtrip_max_abs_difference": 0.0,
+      "validation": "CPU synthetic observations with formal trained weights and fitted Ridge; not dataset NMSE"
+    },
+    {
+      "file": "ASTRF-P_seed789.pth",
+      "sha256": "96609bcdd21fd55bd8eccebe9f8664acc1df9436ecd7da4a9f23de27ec46fae5",
+      "variant": "ASTRF-P",
+      "seed": 789,
+      "source_sha256": {
+        "temporal": "6129aacf4a9802f9ee87bc459002d6895369b9e8a30aab3e41fa426be7431995"
+      },
+      "ridge_sha256": "4519916c249dee3fe8abc2e8b06005234e0278c0c5952c793a6059f7ace8fb95",
+      "neural_parameters": 4668656,
+      "original_forward_max_abs_difference": 0.0,
+      "roundtrip_max_abs_difference": 0.0,
+      "validation": "CPU synthetic observations with formal trained weights and fitted Ridge; not dataset NMSE"
+    },
+    {
+      "file": "ASTRF-L_seed123.pth",
+      "sha256": "33a608654f6501502e0316771b162eee39a298204de145f573f35a288c068b8b",
+      "variant": "ASTRF-L",
+      "seed": 123,
+      "source_sha256": {
+        "temporal": "39ff4b9103e32452a1394e0cda8374b19af1661292407a33c89f279b8b29376f"
+      },
+      "ridge_sha256": "4519916c249dee3fe8abc2e8b06005234e0278c0c5952c793a6059f7ace8fb95",
+      "neural_parameters": 691260,
+      "original_forward_max_abs_difference": 0.0,
+      "roundtrip_max_abs_difference": 0.0,
+      "validation": "CPU synthetic observations with formal trained weights and fitted Ridge; not dataset NMSE"
+    },
+    {
+      "file": "ASTRF-L_seed456.pth",
+      "sha256": "1fb7e87a81e4ceaf1edc59faf633d8b8f18a7c0b699a8fb89e94b9baa8a0c888",
+      "variant": "ASTRF-L",
+      "seed": 456,
+      "source_sha256": {
+        "temporal": "507e7f6d273b1d3b7aee5e9ac631cca3c388ae03c0af644691ab60154f99fa8a"
+      },
+      "ridge_sha256": "4519916c249dee3fe8abc2e8b06005234e0278c0c5952c793a6059f7ace8fb95",
+      "neural_parameters": 691260,
+      "original_forward_max_abs_difference": 0.0,
+      "roundtrip_max_abs_difference": 0.0,
+      "validation": "CPU synthetic observations with formal trained weights and fitted Ridge; not dataset NMSE"
+    },
+    {
+      "file": "ASTRF-L_seed789.pth",
+      "sha256": "a4d483d119b70bedc6fa273f939f0f4f78edf3d83f924460353507f06a61e323",
+      "variant": "ASTRF-L",
+      "seed": 789,
+      "source_sha256": {
+        "temporal": "aae69f207a2228cc7353479c8364a5518162acaecf723a6260124aaf2d9fdb87"
+      },
+      "ridge_sha256": "4519916c249dee3fe8abc2e8b06005234e0278c0c5952c793a6059f7ace8fb95",
+      "neural_parameters": 691260,
+      "original_forward_max_abs_difference": 0.0,
+      "roundtrip_max_abs_difference": 0.0,
+      "validation": "CPU synthetic observations with formal trained weights and fitted Ridge; not dataset NMSE"
+    }
+  ]
+}

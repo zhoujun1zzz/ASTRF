@@ -1,0 +1,874 @@
+{
+  "archive_sha256": "09a38f2707294bd65824888e992de89a6ba5d632e3a589e59b822d06c684219c",
+  "lpan_commit": "b233e652a4cd1532a7e188b18521c688147c4809",
+  "files": [
+    {
+      "path": "reference/frozen_dp/prist_ris/__init__.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/__init__.py",
+      "source_sha256": "305e62ca8586524cb2dd1687da23dbb0aa477119044ba0bbec9775d2ac97cf67",
+      "sha256": "305e62ca8586524cb2dd1687da23dbb0aa477119044ba0bbec9775d2ac97cf67",
+      "transformed": false
+    },
+    {
+      "path": "reference/frozen_dp/prist_ris/anchor_cache.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/anchor_cache.py",
+      "source_sha256": "50f990578e423e0e64aa749272dd7c92b74def06628ccd5d4af9f86ca486b9fb",
+      "sha256": "50f990578e423e0e64aa749272dd7c92b74def06628ccd5d4af9f86ca486b9fb",
+      "transformed": false
+    },
+    {
+      "path": "reference/frozen_dp/prist_ris/checkpoint.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/checkpoint.py",
+      "source_sha256": "8ba04078d1cec2f4d0393fa6c00ab3fbf8ccc7ca4a9780053d8683436c0966da",
+      "sha256": "8ba04078d1cec2f4d0393fa6c00ab3fbf8ccc7ca4a9780053d8683436c0966da",
+      "transformed": false
+    },
+    {
+      "path": "reference/frozen_dp/prist_ris/cli.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/cli.py",
+      "source_sha256": "bbec5cc9e87f084426557a8f3053d429b190ac8c625d992a582b46f85fe1c182",
+      "sha256": "bbec5cc9e87f084426557a8f3053d429b190ac8c625d992a582b46f85fe1c182",
+      "transformed": false
+    },
+    {
+      "path": "reference/frozen_dp/prist_ris/complexity.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/complexity.py",
+      "source_sha256": "c12073b1b4df066b21752fe59bccbf4a960f6eb290f8c520295083f868365c2b",
+      "sha256": "c12073b1b4df066b21752fe59bccbf4a960f6eb290f8c520295083f868365c2b",
+      "transformed": false
+    },
+    {
+      "path": "reference/frozen_dp/prist_ris/contracts.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/contracts.py",
+      "source_sha256": "00087f1efbbeb41c54deb593b5dc7f15811855c0fd4563948d54dd6f46384ec9",
+      "sha256": "00087f1efbbeb41c54deb593b5dc7f15811855c0fd4563948d54dd6f46384ec9",
+      "transformed": false
+    },
+    {
+      "path": "reference/frozen_dp/prist_ris/data.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/data.py",
+      "source_sha256": "89aead7702106010ba150c223f79b4b4e4ad7b8c0b6851e054051aa915bf2b93",
+      "sha256": "89aead7702106010ba150c223f79b4b4e4ad7b8c0b6851e054051aa915bf2b93",
+      "transformed": false
+    },
+    {
+      "path": "reference/frozen_dp/prist_ris/diagnostics.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/diagnostics.py",
+      "source_sha256": "17f846afb64c7339ee084b98352fa48670c49467219da7c83caa5ad738605dd4",
+      "sha256": "17f846afb64c7339ee084b98352fa48670c49467219da7c83caa5ad738605dd4",
+      "transformed": false
+    },
+    {
+      "path": "reference/frozen_dp/prist_ris/engine.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/engine.py",
+      "source_sha256": "e58af497bad504e2563a2317d8784577b9afe65d9b4eda0d39c354208dc686f0",
+      "sha256": "e58af497bad504e2563a2317d8784577b9afe65d9b4eda0d39c354208dc686f0",
+      "transformed": false
+    },
+    {
+      "path": "reference/frozen_dp/prist_ris/experiments.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/experiments.py",
+      "source_sha256": "c874e272d552f54d51c6b7894db42a3f03d32295201911e23ee6bf5bb3659574",
+      "sha256": "c874e272d552f54d51c6b7894db42a3f03d32295201911e23ee6bf5bb3659574",
+      "transformed": false
+    },
+    {
+      "path": "reference/frozen_dp/prist_ris/manifests.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/manifests.py",
+      "source_sha256": "6255d64423de18145548f831ce09e55b0eb012c7e38a4e48170215794dce9ec7",
+      "sha256": "6255d64423de18145548f831ce09e55b0eb012c7e38a4e48170215794dce9ec7",
+      "transformed": false
+    },
+    {
+      "path": "reference/frozen_dp/prist_ris/metrics.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/metrics.py",
+      "source_sha256": "ea5295f3b102652cbc7a42bc4f25219b3055f1adaf508f564251a2047ff1c058",
+      "sha256": "ea5295f3b102652cbc7a42bc4f25219b3055f1adaf508f564251a2047ff1c058",
+      "transformed": false
+    },
+    {
+      "path": "reference/frozen_dp/prist_ris/models.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/models.py",
+      "source_sha256": "27b41bf68bd1054bde68d39f99bae826f32e21797883ee8d7e58d8f9638a4dd1",
+      "sha256": "27b41bf68bd1054bde68d39f99bae826f32e21797883ee8d7e58d8f9638a4dd1",
+      "transformed": false
+    },
+    {
+      "path": "reference/frozen_dp/prist_ris/objectives.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/objectives.py",
+      "source_sha256": "485bf6f1edd7296b4890a58ac3e336b1748e1e284e329a4ced80ab03a4dd284c",
+      "sha256": "485bf6f1edd7296b4890a58ac3e336b1748e1e284e329a4ced80ab03a4dd284c",
+      "transformed": false
+    },
+    {
+      "path": "reference/frozen_dp/prist_ris/paper_matrix.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/paper_matrix.py",
+      "source_sha256": "1159ec389e26a7858f11bfa403c631709fa887a081b94bbfa81b48f9f5a8e51d",
+      "sha256": "1159ec389e26a7858f11bfa403c631709fa887a081b94bbfa81b48f9f5a8e51d",
+      "transformed": false
+    },
+    {
+      "path": "reference/frozen_dp/prist_ris/prior.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/prior.py",
+      "source_sha256": "918e80af45bb9167f5dbb59210ef0b0de7cca344d57939622569e69d73a81b3b",
+      "sha256": "918e80af45bb9167f5dbb59210ef0b0de7cca344d57939622569e69d73a81b3b",
+      "transformed": false
+    },
+    {
+      "path": "reference/frozen_dp/prist_ris/screening.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/screening.py",
+      "source_sha256": "5338890a3478dc3d69bfbf555d2ab87c4359cc1a0c7a05b6a7c07fb5eafcc7e9",
+      "sha256": "5338890a3478dc3d69bfbf555d2ab87c4359cc1a0c7a05b6a7c07fb5eafcc7e9",
+      "transformed": false
+    },
+    {
+      "path": "reference/frozen_dp/prist_ris/temporal_audit.py",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/scripts/frozen_source/prist_ris/temporal_audit.py",
+      "source_sha256": "46db7e69d51100a87837800ac8e5c55f0640d53b023ca04a87bdc2909aeb1459",
+      "sha256": "46db7e69d51100a87837800ac8e5c55f0640d53b023ca04a87bdc2909aeb1459",
+      "transformed": false
+    },
+    {
+      "path": "lpan/__init__.py",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/upstream/PhyMeta-STGT-LPAN/lpan/__init__.py",
+      "source_sha256": "f2a8ca1140bdb3be811536e174ea9d9803915516f281252f05476976fc711a97",
+      "sha256": "f2a8ca1140bdb3be811536e174ea9d9803915516f281252f05476976fc711a97",
+      "transformed": false
+    },
+    {
+      "path": "lpan/models.py",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/upstream/PhyMeta-STGT-LPAN/lpan/models.py",
+      "source_sha256": "818bd7dc79b744b100732bb6437f77f42ab90844504937ddbadb5afb808741bb",
+      "sha256": "818bd7dc79b744b100732bb6437f77f42ab90844504937ddbadb5afb808741bb",
+      "transformed": false
+    },
+    {
+      "path": "lpan/graph.py",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/upstream/PhyMeta-STGT-LPAN/lpan/graph.py",
+      "source_sha256": "29fa2e528d5bb976aec3b0e20543f069032e30ecd942b92c9dfd4f060a35512d",
+      "sha256": "29fa2e528d5bb976aec3b0e20543f069032e30ecd942b92c9dfd4f060a35512d",
+      "transformed": false
+    },
+    {
+      "path": "lpan/objectives.py",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/upstream/PhyMeta-STGT-LPAN/lpan/objectives.py",
+      "source_sha256": "2d639955f5909b752131c0f3902134a14375d87ef66d3ccd684663c835521683",
+      "sha256": "2d639955f5909b752131c0f3902134a14375d87ef66d3ccd684663c835521683",
+      "transformed": false
+    },
+    {
+      "path": "lpan/data.py",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/upstream/PhyMeta-STGT-LPAN/lpan/data.py",
+      "source_sha256": "e2ce300ad2945b08dfc244bc892b42cdafd94c3afb1be45ff064e6d543725b3b",
+      "sha256": "e2ce300ad2945b08dfc244bc892b42cdafd94c3afb1be45ff064e6d543725b3b",
+      "transformed": false
+    },
+    {
+      "path": "lpan/paths.py",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/upstream/PhyMeta-STGT-LPAN/lpan/paths.py",
+      "source_sha256": "91381dcfd844f142de6b0c201fbe6360ca3294c5c90e4c68c3abc25b104ca85d",
+      "sha256": "91381dcfd844f142de6b0c201fbe6360ca3294c5c90e4c68c3abc25b104ca85d",
+      "transformed": false
+    },
+    {
+      "path": "lpan/transfer.py",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/upstream/PhyMeta-STGT-LPAN/lpan/transfer.py",
+      "source_sha256": "2c15f1f17885c54ab87bf8e2d67d7f7d5985f4782c72db12f989d1b4ed3e5297",
+      "sha256": "2c15f1f17885c54ab87bf8e2d67d7f7d5985f4782c72db12f989d1b4ed3e5297",
+      "transformed": false
+    },
+    {
+      "path": "third_party/LPAN_LICENSE",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/upstream/PhyMeta-STGT-LPAN/LICENSE",
+      "source_sha256": "6526f41be90285355070037134e86397535bbea513c72cb5299186951521d6a1",
+      "sha256": "6526f41be90285355070037134e86397535bbea513c72cb5299186951521d6a1",
+      "transformed": false
+    },
+    {
+      "path": "experiments/archived_configs/T2_direct010_seed123_52e48c56b3.json",
+      "archive_member": "inputs/prist_project/runs/e2e_prior_transfer_v1/runs/T2_direct010_seed123/config.json",
+      "source_sha256": "52e48c56b34311ecc4dc741de5c693f1bf18d981ba37a19ce3cff4a9e7afc531",
+      "sha256": "52e48c56b34311ecc4dc741de5c693f1bf18d981ba37a19ce3cff4a9e7afc531",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/data_efficiency_seed123_fraction_0.10_direct_s3_ec64285f1b.json",
+      "archive_member": "inputs/prist_project/runs/paper_matrix_final_v3/runs/data_efficiency/data_efficiency_seed123_fraction_0.10_direct_s3/config.json",
+      "source_sha256": "ec64285f1b1a2f97123f4f14f6006253d5e7a1eaafdfc7ed43e10b7125dabeba",
+      "sha256": "ec64285f1b1a2f97123f4f14f6006253d5e7a1eaafdfc7ed43e10b7125dabeba",
+      "transformed": true
+    },
+    {
+      "path": "assets/ridge/1529aef3febca6efe59cf331475b59d3d391f4a283d8f5e0902f251825ccc4fd.npz",
+      "archive_member": "inputs/prist_project/runs/paper_matrix_final_v3/priors/mobility/data_efficiency/seed123/fraction_0.10.npz",
+      "source_sha256": "1529aef3febca6efe59cf331475b59d3d391f4a283d8f5e0902f251825ccc4fd",
+      "sha256": "1529aef3febca6efe59cf331475b59d3d391f4a283d8f5e0902f251825ccc4fd",
+      "transformed": false
+    },
+    {
+      "path": "experiments/archived_configs/T2_direct010_seed456_4fc3559ae5.json",
+      "archive_member": "inputs/prist_project/runs/e2e_prior_transfer_v1/runs/T2_direct010_seed456/config.json",
+      "source_sha256": "4fc3559ae51cb6d80499eba682f8eb84ca46fb6b08dbba90dcd581b7b3776ccb",
+      "sha256": "4fc3559ae51cb6d80499eba682f8eb84ca46fb6b08dbba90dcd581b7b3776ccb",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/data_efficiency_seed456_fraction_0.10_direct_s3_28d72108ea.json",
+      "archive_member": "inputs/prist_project/runs/data_efficiency_10pct_multiseed_v1/runs/data_efficiency/data_efficiency_seed456_fraction_0.10_direct_s3/config.json",
+      "source_sha256": "28d72108ea17f163b7ae1a645d86d1e41d8034b98faa6c48522ac6bde7186ae8",
+      "sha256": "28d72108ea17f163b7ae1a645d86d1e41d8034b98faa6c48522ac6bde7186ae8",
+      "transformed": true
+    },
+    {
+      "path": "assets/ridge/d07fa0cabb4ef13311f670bbb71aabe32620ba7eb238f072f5168971404dd635.npz",
+      "archive_member": "inputs/prist_project/runs/data_efficiency_10pct_multiseed_v1/priors/mobility/data_efficiency/seed456/fraction_0.10.npz",
+      "source_sha256": "d07fa0cabb4ef13311f670bbb71aabe32620ba7eb238f072f5168971404dd635",
+      "sha256": "d07fa0cabb4ef13311f670bbb71aabe32620ba7eb238f072f5168971404dd635",
+      "transformed": false
+    },
+    {
+      "path": "experiments/archived_configs/T2_direct010_seed789_8f6e0fc56e.json",
+      "archive_member": "inputs/prist_project/runs/e2e_prior_transfer_v1/runs/T2_direct010_seed789/config.json",
+      "source_sha256": "8f6e0fc56e1c633dce3a527679c12cbaaf61524934280ca1a6ad90abec51a0a2",
+      "sha256": "8f6e0fc56e1c633dce3a527679c12cbaaf61524934280ca1a6ad90abec51a0a2",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/data_efficiency_seed789_fraction_0.10_direct_s3_4ef882c40c.json",
+      "archive_member": "inputs/prist_project/runs/data_efficiency_10pct_multiseed_v1/runs/data_efficiency/data_efficiency_seed789_fraction_0.10_direct_s3/config.json",
+      "source_sha256": "4ef882c40c25183ff5aab7784ac707e1ee6c7910a33130c65ece25d01160a831",
+      "sha256": "4ef882c40c25183ff5aab7784ac707e1ee6c7910a33130c65ece25d01160a831",
+      "transformed": true
+    },
+    {
+      "path": "assets/ridge/6379b2405362c44fdac0b4f25d2e53001651707ae5fb7706b2cb25e3b62ea99b.npz",
+      "archive_member": "inputs/prist_project/runs/data_efficiency_10pct_multiseed_v1/priors/mobility/data_efficiency/seed789/fraction_0.10.npz",
+      "source_sha256": "6379b2405362c44fdac0b4f25d2e53001651707ae5fb7706b2cb25e3b62ea99b",
+      "sha256": "6379b2405362c44fdac0b4f25d2e53001651707ae5fb7706b2cb25e3b62ea99b",
+      "transformed": false
+    },
+    {
+      "path": "assets/ridge/f2d215bbc4fdaae91f1a78c0d1f31360d817c47bd662966cd11252cb72beff9e.npz",
+      "archive_member": "inputs/prist_project/runs/paper_matrix_final_v3/priors/mobility/data_efficiency/seed123/fraction_0.25.npz",
+      "source_sha256": "f2d215bbc4fdaae91f1a78c0d1f31360d817c47bd662966cd11252cb72beff9e",
+      "sha256": "f2d215bbc4fdaae91f1a78c0d1f31360d817c47bd662966cd11252cb72beff9e",
+      "transformed": false
+    },
+    {
+      "path": "assets/ridge/12187fbdee01f5f6c35ac102277e3d827bf4cedeff59bb8f1c211576b03da3f5.npz",
+      "archive_member": "inputs/prist_project/runs/data_efficiency_10pct_multiseed_v1/priors/mobility/data_efficiency/seed456/fraction_0.25.npz",
+      "source_sha256": "12187fbdee01f5f6c35ac102277e3d827bf4cedeff59bb8f1c211576b03da3f5",
+      "sha256": "12187fbdee01f5f6c35ac102277e3d827bf4cedeff59bb8f1c211576b03da3f5",
+      "transformed": false
+    },
+    {
+      "path": "assets/ridge/74fc66bafc5021fd4afcb9a77ce058a7dd2dda0504706853cd2b8f680dff9323.npz",
+      "archive_member": "inputs/prist_project/runs/data_efficiency_10pct_multiseed_v1/priors/mobility/data_efficiency/seed789/fraction_0.25.npz",
+      "source_sha256": "74fc66bafc5021fd4afcb9a77ce058a7dd2dda0504706853cd2b8f680dff9323",
+      "sha256": "74fc66bafc5021fd4afcb9a77ce058a7dd2dda0504706853cd2b8f680dff9323",
+      "transformed": false
+    },
+    {
+      "path": "assets/ridge/fdcb220bb48d89741f0aba00f29f573e100968380b14cae0d427cbd908c2ed3e.npz",
+      "archive_member": "inputs/prist_project/runs/paper_matrix_final_v3/priors/mobility/data_efficiency/seed123/fraction_0.50.npz",
+      "source_sha256": "fdcb220bb48d89741f0aba00f29f573e100968380b14cae0d427cbd908c2ed3e",
+      "sha256": "fdcb220bb48d89741f0aba00f29f573e100968380b14cae0d427cbd908c2ed3e",
+      "transformed": false
+    },
+    {
+      "path": "assets/ridge/a216c92aa7bf27d3acb37ad68d4f52edab2863d7f47588964fc0a62fda686980.npz",
+      "archive_member": "inputs/submission/sources/seed456_31007/runs/overnight_dataeff_seed456_v1/priors/mobility/data_efficiency/seed456/fraction_0.50.npz",
+      "source_sha256": "a216c92aa7bf27d3acb37ad68d4f52edab2863d7f47588964fc0a62fda686980",
+      "sha256": "a216c92aa7bf27d3acb37ad68d4f52edab2863d7f47588964fc0a62fda686980",
+      "transformed": false
+    },
+    {
+      "path": "assets/ridge/5c71e9fac3436b5fe95525daab2a717f96e465be8f84ab899739c88f39bac57b.npz",
+      "archive_member": "inputs/submission/sources/seed789_lite_32900/runs/overnight_dataeff_seed789_v1/priors/mobility/data_efficiency/seed789/fraction_0.50.npz",
+      "source_sha256": "5c71e9fac3436b5fe95525daab2a717f96e465be8f84ab899739c88f39bac57b",
+      "sha256": "5c71e9fac3436b5fe95525daab2a717f96e465be8f84ab899739c88f39bac57b",
+      "transformed": false
+    },
+    {
+      "path": "assets/ridge/4519916c249dee3fe8abc2e8b06005234e0278c0c5952c793a6059f7ace8fb95.npz",
+      "archive_member": "inputs/prist_project/runs/paper_matrix_final_v3/priors/mobility/data_efficiency/seed123/fraction_1.00.npz",
+      "source_sha256": "4519916c249dee3fe8abc2e8b06005234e0278c0c5952c793a6059f7ace8fb95",
+      "sha256": "4519916c249dee3fe8abc2e8b06005234e0278c0c5952c793a6059f7ace8fb95",
+      "transformed": false
+    },
+    {
+      "path": "assets/ridge/0094376fe29c4a39f0bb5624530eef07b5ebe6031c1896815c828543b1af186c.npz",
+      "archive_member": "inputs/submission/sources/seed456_31007/runs/overnight_dataeff_seed456_v1/priors/mobility/data_efficiency/seed456/fraction_1.00.npz",
+      "source_sha256": "0094376fe29c4a39f0bb5624530eef07b5ebe6031c1896815c828543b1af186c",
+      "sha256": "0094376fe29c4a39f0bb5624530eef07b5ebe6031c1896815c828543b1af186c",
+      "transformed": false
+    },
+    {
+      "path": "assets/ridge/94a9199f35e1c119d99c11305440ad41c399165c585d72174285e56b8a811a94.npz",
+      "archive_member": "inputs/submission/sources/seed789_lite_32900/runs/overnight_dataeff_seed789_v1/priors/mobility/data_efficiency/seed789/fraction_1.00.npz",
+      "source_sha256": "94a9199f35e1c119d99c11305440ad41c399165c585d72174285e56b8a811a94",
+      "sha256": "94a9199f35e1c119d99c11305440ad41c399165c585d72174285e56b8a811a94",
+      "transformed": false
+    },
+    {
+      "path": "experiments/archived_configs/edsr_f100_s123_aa834875ac.json",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/runs/edsr_f100_s123/config.json",
+      "source_sha256": "aa834875acdb75332635c955ab72b74a34d8980e67c6dd73b10809ca090d586a",
+      "sha256": "c37c4e3d85e41a3dab6210104e1a2e88ccf4e66c0bf72b4050e06e537015de7a",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/edsr_f100_s456_4c5bfc9559.json",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/runs/edsr_f100_s456/config.json",
+      "source_sha256": "4c5bfc9559d424a4e81bbd5b7fdad6496e748358d45edc6c529397eb9ad5ab8e",
+      "sha256": "5b1f7320fb5f482215d07ef2f7cd13c12523581130bab6bfa1247299eac800e4",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/edsr_f100_s789_5163253c33.json",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/runs/edsr_f100_s789/config.json",
+      "source_sha256": "5163253c33398c18d396c52887164b3889280d9a51551cc402370b7e51bfc612",
+      "sha256": "3b980d3c5a0bab8a8d612fdd41ee29725d569e60bafa500b4244bee74baa8c2f",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/lpan_f010_s123_45d3ffbb35.json",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/runs/lpan_f010_s123/config.json",
+      "source_sha256": "45d3ffbb355b53708e06ff0612d600e99dcb047e1cd0e3d3b48d4ac67201cf2d",
+      "sha256": "0c34420a20a4dd36c78d41aac45d3c2dcc9cf746f825eaf740fb9608633ab969",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/lpan_f010_s456_60519dad52.json",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/runs/lpan_f010_s456/config.json",
+      "source_sha256": "60519dad52ce89c32c6ff70ad7c74d0616c2eb1ce10346a2ef0f48db78d8672c",
+      "sha256": "c6ec905fd6a67b794bb83379a16e6819aba63d6d50c82aa406590c3912832f1a",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/lpan_f010_s789_d1f941b76c.json",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/runs/lpan_f010_s789/config.json",
+      "source_sha256": "d1f941b76c388cc865964a074b259b1d70b5b2cbcb6bbb3c889bd4a025f676de",
+      "sha256": "551c6f9b177ca545a8215e17f1a88678c9cde2ecd6538bb7fdaa63d714d26f15",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/lpan_f025_s123_e198d0d712.json",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/runs/lpan_f025_s123/config.json",
+      "source_sha256": "e198d0d712dd0f424ab0002ef00284996ff674d865918ff8c8caec78ffe8e92a",
+      "sha256": "91d79d85fead5e5a8f35c2333efe797acd142625d3e3e9750161de1b1af12940",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/lpan_f025_s456_c558357038.json",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/runs/lpan_f025_s456/config.json",
+      "source_sha256": "c5583570382a8a87b44c7f8ca04f29a9e9ef64653b217e5af40220ef747026ec",
+      "sha256": "90689ddd81a3098397f1d8a7e3fd9a754cf9d18398eacc968840621a88849d56",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/lpan_f025_s789_7f65f35864.json",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/runs/lpan_f025_s789/config.json",
+      "source_sha256": "7f65f35864fe367910fb35cdc9c8d75fdc0507acf25c91ba64a34108d56d06c8",
+      "sha256": "bd48b1fc842769480bac714b7c5b6ef733a99e4597891cbf53be169b508c1e9d",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/lpan_f050_s123_eb7dc0f4b3.json",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/runs/lpan_f050_s123/config.json",
+      "source_sha256": "eb7dc0f4b39f12e6440de15dde7ccda795c35df55dcff95d9aea09f819c6be15",
+      "sha256": "be7ae6f0f0997f7df9705a5f79bafe0dc80bb1336e64dd7a52895a2c8839eb83",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/lpan_f050_s456_384b029757.json",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/runs/lpan_f050_s456/config.json",
+      "source_sha256": "384b02975784a57b97f74c129033841408f64fed244557bb06ffb11ff49dd64e",
+      "sha256": "08cdf838647b78d62b92cbb063d7c81410004c828da41b8e941110b7983d585d",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/lpan_f050_s789_2d6b6ce196.json",
+      "archive_member": "inputs/prist_project/runs/external_baselines_efficiency_v3/runs/lpan_f050_s789/config.json",
+      "source_sha256": "2d6b6ce19685ea4ec4e983d7641d04b4d8aae93a08b984d1084b7ab9362a38e9",
+      "sha256": "1b78a38a2c53f259cd3ad47ff88a7891ac606cd054338ac868d7aea89f0c5d0c",
+      "transformed": true
+    },
+    {
+      "path": "experiments/subsets/data_efficiency_seed123.json",
+      "archive_member": "inputs/prist_project/runs/paper_matrix_final_v3/manifests/data_efficiency_seed123.json",
+      "source_sha256": "c806aeded75271d459b85da41b71c371e755ab1a4e5f697e812f786c41665137",
+      "sha256": "c806aeded75271d459b85da41b71c371e755ab1a4e5f697e812f786c41665137",
+      "transformed": true
+    },
+    {
+      "path": "experiments/subsets/data_efficiency_seed456.json",
+      "archive_member": "inputs/prist_project/runs/data_efficiency_10pct_multiseed_v1/manifests/data_efficiency_seed456.json",
+      "source_sha256": "baafe6fd45b43525f4a728bbaf8b10783b04d8dce7a275737318a511e2fcd3c2",
+      "sha256": "baafe6fd45b43525f4a728bbaf8b10783b04d8dce7a275737318a511e2fcd3c2",
+      "transformed": true
+    },
+    {
+      "path": "experiments/subsets/data_efficiency_seed789.json",
+      "archive_member": "inputs/prist_project/runs/data_efficiency_10pct_multiseed_v1/manifests/data_efficiency_seed789.json",
+      "source_sha256": "e6fa9ccc1543e1502336cffffa6852710ac2b0d77c99df7646277376e8f1245f",
+      "sha256": "e6fa9ccc1543e1502336cffffa6852710ac2b0d77c99df7646277376e8f1245f",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/balanced_st_spatial_seed123_90683947c2.json",
+      "archive_member": "inputs/submission/sources/seed456_31007/runs/balanced_st_seed123_v1/spatial/balanced_st_spatial_seed123/config.json",
+      "source_sha256": "90683947c230aa4ee3a55a5d00e18eba53f53ee18e94cf2d6b46638a4d11125b",
+      "sha256": "90683947c230aa4ee3a55a5d00e18eba53f53ee18e94cf2d6b46638a4d11125b",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/balanced_st_tl24_t3block_seed123_218ea3f4ee.json",
+      "archive_member": "inputs/submission/sources/seed456_31007/runs/balanced_st_seed123_v1/temporal/balanced_st_tl24_t3block_seed123/config.json",
+      "source_sha256": "218ea3f4eee63d3e77cef2ee356fab0e1831443d48fb380a9255fe1f0198dc33",
+      "sha256": "218ea3f4eee63d3e77cef2ee356fab0e1831443d48fb380a9255fe1f0198dc33",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/balanced30_spatial_seed456_8c27117b0d.json",
+      "archive_member": "inputs/submission/sources/seed456_31007/runs/lite_balanced30_multiseed_v1/spatial/balanced30_spatial_seed456/config.json",
+      "source_sha256": "8c27117b0d54193d9c4078c6f3d4f4b8fe95404ba12b361b2a943f9ded480172",
+      "sha256": "8c27117b0d54193d9c4078c6f3d4f4b8fe95404ba12b361b2a943f9ded480172",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/balanced30_spatial_seed789_aa86940e06.json",
+      "archive_member": "inputs/submission/sources/seed456_31007/runs/lite_balanced30_multiseed_v1/spatial/balanced30_spatial_seed789/config.json",
+      "source_sha256": "aa86940e0636041c0e81e9b18239f9f0f292ede9d3e11ef6a70e59ca3bec7e51",
+      "sha256": "aa86940e0636041c0e81e9b18239f9f0f292ede9d3e11ef6a70e59ca3bec7e51",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/balanced30_tl24_seed456_c7cbd7c124.json",
+      "archive_member": "inputs/submission/sources/seed456_31007/runs/lite_balanced30_multiseed_v1/temporal/balanced30_tl24_seed456/config.json",
+      "source_sha256": "c7cbd7c124fea86a9de61df05be3c44ad6f02e732a23515d65bfd273e21d75b2",
+      "sha256": "c7cbd7c124fea86a9de61df05be3c44ad6f02e732a23515d65bfd273e21d75b2",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/balanced30_tl24_seed789_a9cb00b8d8.json",
+      "archive_member": "inputs/submission/sources/seed456_31007/runs/lite_balanced30_multiseed_v1/temporal/balanced30_tl24_seed789/config.json",
+      "source_sha256": "a9cb00b8d8836b96cb8685919a60d16e6e529e95a6d4045fbfa76591597bc7ef",
+      "sha256": "a9cb00b8d8836b96cb8685919a60d16e6e529e95a6d4045fbfa76591597bc7ef",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/lite_balanced30_spatial_seed123_ca38564885.json",
+      "archive_member": "inputs/submission/sources/seed456_31007/runs/lite_balanced30_seed123_v1/spatial/lite_balanced30_spatial_seed123/config.json",
+      "source_sha256": "ca38564885d9e9a6477db129ea48bd129d7031347db690c7095a03fee972c563",
+      "sha256": "ca38564885d9e9a6477db129ea48bd129d7031347db690c7095a03fee972c563",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/lite_balanced30_tl24_seed123_6f4458b705.json",
+      "archive_member": "inputs/submission/sources/seed456_31007/runs/lite_balanced30_seed123_v1/temporal/lite_balanced30_tl24_seed123/config.json",
+      "source_sha256": "6f4458b705e8d252a0b5c6c027eb7ca99ae37b5af38458f5afc9281d2ed4bcb2",
+      "sha256": "6f4458b705e8d252a0b5c6c027eb7ca99ae37b5af38458f5afc9281d2ed4bcb2",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/prist_ris_lite_a_seed123_fraction_1.00_b54aa0ec5d.json",
+      "archive_member": "inputs/submission/sources/seed456_31007/runs/lite_full_v1/prist_ris_lite_a_seed123_fraction_1.00/config.json",
+      "source_sha256": "b54aa0ec5da9e4da6dbd1ccfec25af46bb4c4b1024455be9fa3de01ebbd8f6af",
+      "sha256": "b54aa0ec5da9e4da6dbd1ccfec25af46bb4c4b1024455be9fa3de01ebbd8f6af",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/prist_ris_lite_b_seed123_fraction_0.25_9954a14e3a.json",
+      "archive_member": "inputs/submission/sources/seed456_31007/runs/lite_screening_v1/runs/prist_ris_lite_b_seed123_fraction_0.25/config.json",
+      "source_sha256": "9954a14e3a089ff5e798fc97a6b369db8212a18dbf4f8cdc45e7e67408540a20",
+      "sha256": "9954a14e3a089ff5e798fc97a6b369db8212a18dbf4f8cdc45e7e67408540a20",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/data_efficiency_seed456_fraction_0.50_prior_s3_81e08f53e9.json",
+      "archive_member": "inputs/submission/sources/seed456_31007/runs/overnight_dataeff_seed456_v1/runs/data_efficiency/data_efficiency_seed456_fraction_0.50_prior_s3/config.json",
+      "source_sha256": "81e08f53e9d6cea112b4f2da066b01c8be00528e1661bbcf9283b3a8796b82ce",
+      "sha256": "81e08f53e9d6cea112b4f2da066b01c8be00528e1661bbcf9283b3a8796b82ce",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/spatial_base_seed456_dev4096_bac7b5a521.json",
+      "archive_member": "inputs/submission/sources/seed456_31007/runs/paper_ablation_multiseed_v1/spatial/seed456/spatial_base_seed456_dev4096/config.json",
+      "source_sha256": "bac7b5a5213ef086268bf3dbc422f463e746c4561f03d7feda7ba8a4567776f4",
+      "sha256": "bac7b5a5213ef086268bf3dbc422f463e746c4561f03d7feda7ba8a4567776f4",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/spatial_coord_se_seed456_dev4096_446813f5bd.json",
+      "archive_member": "inputs/submission/sources/seed456_31007/runs/paper_ablation_multiseed_v1/spatial/seed456/spatial_coord_se_seed456_dev4096/config.json",
+      "source_sha256": "446813f5bda63955a3f2316da773dd9d4882ca3625f72de1f7be855dbf9d6253",
+      "sha256": "446813f5bda63955a3f2316da773dd9d4882ca3625f72de1f7be855dbf9d6253",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/spatial_coord_seed456_dev4096_35719e6777.json",
+      "archive_member": "inputs/submission/sources/seed456_31007/runs/paper_ablation_multiseed_v1/spatial/seed456/spatial_coord_seed456_dev4096/config.json",
+      "source_sha256": "35719e67770be0746655632499552822360115557fb98ce4c985fd43335794fd",
+      "sha256": "35719e67770be0746655632499552822360115557fb98ce4c985fd43335794fd",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/tl24_0173cdb686.json",
+      "archive_member": "inputs/submission/sources/seed456_31007/runs/temporal_lite_v1/runs/tl24/config.json",
+      "source_sha256": "0173cdb68611433da153d723311e276f1e0c83c1b75f5faf100b51bf20b723e4",
+      "sha256": "0173cdb68611433da153d723311e276f1e0c83c1b75f5faf100b51bf20b723e4",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/data_efficiency_seed789_fraction_0.50_prior_s3_9275faca57.json",
+      "archive_member": "inputs/submission/sources/seed789_lite_32900/runs/overnight_dataeff_seed789_v1/runs/data_efficiency/data_efficiency_seed789_fraction_0.50_prior_s3/config.json",
+      "source_sha256": "9275faca572ed4eb23eec05c028a0078486ead20d1c2e389088459cf7f086c30",
+      "sha256": "9275faca572ed4eb23eec05c028a0078486ead20d1c2e389088459cf7f086c30",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/spatial_base_seed789_dev4096_e7e59ab718.json",
+      "archive_member": "inputs/submission/sources/seed789_lite_32900/runs/paper_ablation_multiseed_v1/spatial/seed789/spatial_base_seed789_dev4096/config.json",
+      "source_sha256": "e7e59ab718964d3fa6dc2797e6dd1dfa40a9ecd627b151883a1134421445ee4d",
+      "sha256": "e7e59ab718964d3fa6dc2797e6dd1dfa40a9ecd627b151883a1134421445ee4d",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/spatial_coord_se_seed789_dev4096_4bd7f26ad5.json",
+      "archive_member": "inputs/submission/sources/seed789_lite_32900/runs/paper_ablation_multiseed_v1/spatial/seed789/spatial_coord_se_seed789_dev4096/config.json",
+      "source_sha256": "4bd7f26ad57dda97778ae36fe0539eccea569dc97ea33a6eac40befbbdbf6065",
+      "sha256": "4bd7f26ad57dda97778ae36fe0539eccea569dc97ea33a6eac40befbbdbf6065",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/spatial_coord_seed789_dev4096_16b527adb5.json",
+      "archive_member": "inputs/submission/sources/seed789_lite_32900/runs/paper_ablation_multiseed_v1/spatial/seed789/spatial_coord_seed789_dev4096/config.json",
+      "source_sha256": "16b527adb59611c27fa2338ae0516876032f9eeea2ef0993a1a20edad82ae0db",
+      "sha256": "16b527adb59611c27fa2338ae0516876032f9eeea2ef0993a1a20edad82ae0db",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/data_efficiency_seed123_fraction_0.10_prior_s3_209ed2104f.json",
+      "archive_member": "inputs/prist_project/runs/paper_matrix_final_v3/runs/data_efficiency/data_efficiency_seed123_fraction_0.10_prior_s3/config.json",
+      "source_sha256": "209ed2104fe0724319a6da94dcc76cc51d4bae5e346838851402cedc3ebd22b6",
+      "sha256": "209ed2104fe0724319a6da94dcc76cc51d4bae5e346838851402cedc3ebd22b6",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/D1_RISCoord_cosine_100_seed123_dev4096_dcef662529.json",
+      "archive_member": "inputs/prist_project/runs/formal_spatial_ablation_dev4096_seed123/D1_RISCoord_cosine_100_seed123_dev4096/config.json",
+      "source_sha256": "dcef662529cee5c7114dc3e4e0e1f4df424ec2683575b4ad63e2a2cdf9fa9289",
+      "sha256": "dcef662529cee5c7114dc3e4e0e1f4df424ec2683575b4ad63e2a2cdf9fa9289",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/v31_mobility_c_dev_h80_seed123_fp32_fe57ea099e.json",
+      "archive_member": "inputs/prist_project/runs/v3_1_dev/v31_mobility_c_dev_h80_seed123_fp32/config.json",
+      "source_sha256": "fe57ea099ec20596dff501a5bfaa24f4e7f9131767ba240b4617f3af8fbef7bf",
+      "sha256": "fe57ea099ec20596dff501a5bfaa24f4e7f9131767ba240b4617f3af8fbef7bf",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/v31_mobility_c_q0only_h80_seed123_e6_e90f88936f.json",
+      "archive_member": "inputs/prist_project/runs/v3_1_ablation/v31_mobility_c_q0only_h80_seed123_e6/config.json",
+      "source_sha256": "e90f88936f06d62654f8caba68c3ae04a65c6a04f3f211043896606768d0143d",
+      "sha256": "e90f88936f06d62654f8caba68c3ae04a65c6a04f3f211043896606768d0143d",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/v31_mobility_b_q0only_h80_seed123_e6_c1a616770b.json",
+      "archive_member": "inputs/prist_project/runs/v3_1_ablation/v31_mobility_b_q0only_h80_seed123_e6/config.json",
+      "source_sha256": "c1a616770be032ae2e1da324cdcc99a717f7d5f345cb76358bc90c5147c9228d",
+      "sha256": "c1a616770be032ae2e1da324cdcc99a717f7d5f345cb76358bc90c5147c9228d",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/spatial_se_only_seed789_dev4096_5198a4afd9.json",
+      "archive_member": "inputs/prist_project/runs/paper_spatial_se_only_multiseed_v1/seed789/spatial_se_only_seed789_dev4096/config.json",
+      "source_sha256": "5198a4afd9fab77f9690134f0573644acc4ab5537eb6e0d13a20a848ff61503c",
+      "sha256": "5198a4afd9fab77f9690134f0573644acc4ab5537eb6e0d13a20a848ff61503c",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/D1_RISCoord_SE_cosine_100_seed123_dev4096_c3f7770947.json",
+      "archive_member": "inputs/prist_project/runs/formal_spatial_ablation_dev4096_seed123/D1_RISCoord_SE_cosine_100_seed123_dev4096/config.json",
+      "source_sha256": "c3f7770947accf5e87401fc270b86291cfa4d327fd8b3391d4198d5908048f42",
+      "sha256": "c3f7770947accf5e87401fc270b86291cfa4d327fd8b3391d4198d5908048f42",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/P1_ris_direct.interrupted_20260821_020502_d6a24b28d3.json",
+      "archive_member": "inputs/prist_project/runs/position_screening/position_semantics_p1_p3_seed123/runs/P1_ris_direct.interrupted_20260821_020502/config.json",
+      "source_sha256": "d6a24b28d311564ea5364012b2ee69c9e440062c507bd910a68c16be5ed1f7e0",
+      "sha256": "d6a24b28d311564ea5364012b2ee69c9e440062c507bd910a68c16be5ed1f7e0",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/v31_q0q3_mobility_c_smoke_seed123_aaadd84c73.json",
+      "archive_member": "inputs/prist_project/runs/v3_1_q0q3_dev/v31_q0q3_mobility_c_smoke_seed123/config.json",
+      "source_sha256": "aaadd84c73b11edc6ef753f8dd1185761bffcc835289b08aa979b7b06003ec79",
+      "sha256": "aaadd84c73b11edc6ef753f8dd1185761bffcc835289b08aa979b7b06003ec79",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/v31_q0q3_mobility_c_dev_h80_seed123_fp32_b6b578114b.json",
+      "archive_member": "inputs/prist_project/runs/v3_1_q0q3_dev/v31_q0q3_mobility_c_dev_h80_seed123_fp32/config.json",
+      "source_sha256": "b6b578114b0e9d43f53d5ab203024de4c4560699bdac10e5928d961b0b9274c6",
+      "sha256": "b6b578114b0e9d43f53d5ab203024de4c4560699bdac10e5928d961b0b9274c6",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/P2_ris_gated_6a0d78bdd2.json",
+      "archive_member": "inputs/prist_project/runs/position_screening/position_semantics_p1_p3_seed123/runs/P2_ris_gated/config.json",
+      "source_sha256": "6a0d78bdd2a7ebfabbb46e6c623b3954d5089abd48863a172f7ed275e296174d",
+      "sha256": "6a0d78bdd2a7ebfabbb46e6c623b3954d5089abd48863a172f7ed275e296174d",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/P3_attention_ris_fd4d3cbd9b.json",
+      "archive_member": "inputs/prist_project/runs/position_screening/position_semantics_p1_p3_seed123/runs/P3_attention_ris/config.json",
+      "source_sha256": "fd4d3cbd9b33e896a276f5d292d1da70c94bcff552dbebfbf639fb7cd8131ada",
+      "sha256": "fd4d3cbd9b33e896a276f5d292d1da70c94bcff552dbebfbf639fb7cd8131ada",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/B64_42eaaedf7d.json",
+      "archive_member": "inputs/prist_project/runs/spatial_screening/v32_s1_spatial_pareto_seed123/runs/B64/config.json",
+      "source_sha256": "42eaaedf7d322cc1020d4d0f2724f9d1389064c1bc73ef167243562f361e6b71",
+      "sha256": "42eaaedf7d322cc1020d4d0f2724f9d1389064c1bc73ef167243562f361e6b71",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/B48_4a11f2bff3.json",
+      "archive_member": "inputs/prist_project/runs/spatial_screening/v32_s1_spatial_pareto_seed123/runs/B48/config.json",
+      "source_sha256": "4a11f2bff38c3c7ca10c09307ab1bade8e48220ff7a4a8cd908a0da43242bb8f",
+      "sha256": "4a11f2bff38c3c7ca10c09307ab1bade8e48220ff7a4a8cd908a0da43242bb8f",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/S2_multiscale_d30c12b1d3.json",
+      "archive_member": "inputs/prist_project/runs/spatial_modules/s2_s3_modules_seed123/runs/S2_multiscale/config.json",
+      "source_sha256": "d30c12b1d3be8e12018778b6a1eaafd6b5329a185b472758f5e8e0eeda263e9a",
+      "sha256": "d30c12b1d3be8e12018778b6a1eaafd6b5329a185b472758f5e8e0eeda263e9a",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/D1_6cab1b44b8.json",
+      "archive_member": "inputs/prist_project/runs/spatial_screening/v32_s1_spatial_pareto_seed123/runs/D1/config.json",
+      "source_sha256": "6cab1b44b8ebb95972f6fa221bdabf4776c55dd34e22cbbd55421e952c489b5d",
+      "sha256": "6cab1b44b8ebb95972f6fa221bdabf4776c55dd34e22cbbd55421e952c489b5d",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/D2_92c55ac543.json",
+      "archive_member": "inputs/prist_project/runs/spatial_screening/v32_s1_spatial_pareto_seed123/runs/D2/config.json",
+      "source_sha256": "92c55ac543e095dfd13603110f7b8b1919c9eed80b177d65ca0d9631d674b2a9",
+      "sha256": "92c55ac543e095dfd13603110f7b8b1919c9eed80b177d65ca0d9631d674b2a9",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/p4_antenna_index_only_h80_seed123_e30_c7395ec767.json",
+      "archive_member": "inputs/prist_project/runs/position_screening_extra/p4_antenna_index_only_h80_seed123_e30/config.json",
+      "source_sha256": "c7395ec767a6b632bd35d65ce6b4c572f628da27c76ff2806370c59d49ec752e",
+      "sha256": "c7395ec767a6b632bd35d65ce6b4c572f628da27c76ff2806370c59d49ec752e",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/b80_position_v3_h80_seed123_e100_60c60f5b9b.json",
+      "archive_member": "inputs/prist_project/runs/spatial_long/b80_position_v3_h80_seed123_e100/config.json",
+      "source_sha256": "60c60f5b9b6019c6a9b6c723b62cf3146256914d080c7a95c036b1369e07d076",
+      "sha256": "60c60f5b9b6019c6a9b6c723b62cf3146256914d080c7a95c036b1369e07d076",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/T2_trend_residual_9daa9ff50a.json",
+      "archive_member": "inputs/prist_project/runs/temporal_modules/t1_t4_modules_seed123/runs/T2_trend_residual/config.json",
+      "source_sha256": "9daa9ff50ad8d17f0583ad38496fce0879a0a30f9a6de071e317add0e18eea49",
+      "sha256": "9daa9ff50ad8d17f0583ad38496fce0879a0a30f9a6de071e317add0e18eea49",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/T3_delta_ceb9f42db4.json",
+      "archive_member": "inputs/prist_project/runs/temporal_modules/t1_t4_modules_seed123/runs/T3_delta/config.json",
+      "source_sha256": "ceb9f42db417a8ee3d858ce302f13c1f9069651e386ad28f407067af68ebdd49",
+      "sha256": "ceb9f42db417a8ee3d858ce302f13c1f9069651e386ad28f407067af68ebdd49",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/d1_h80_332_f1_seed123_long_7cf54688a6.json",
+      "archive_member": "inputs/prist_project/runs/v32_long_controls/d1_h80_332_f1_seed123_long/config.json",
+      "source_sha256": "7cf54688a6b4942c34273bcf931f073850821594975c8432e99ac2a8bb420bc1",
+      "sha256": "7cf54688a6b4942c34273bcf931f073850821594975c8432e99ac2a8bb420bc1",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/v31_obsattn_c_dev_h80_seed123_fp32_7343c1f9f4.json",
+      "archive_member": "inputs/prist_project/runs/v3_1_obsattn_dev/v31_obsattn_c_dev_h80_seed123_fp32/config.json",
+      "source_sha256": "7343c1f9f44bb8155ae51406f39e1dd9958ac09aba921b44b942a18aa36397ef",
+      "sha256": "7343c1f9f44bb8155ae51406f39e1dd9958ac09aba921b44b942a18aa36397ef",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/v31_obsattn_c_true_residual_h80_seed123_gate_4efb3b17b4.json",
+      "archive_member": "inputs/prist_project/runs/v3_1_obsattn_dev/v31_obsattn_c_true_residual_h80_seed123_gate/config.json",
+      "source_sha256": "4efb3b17b4ca84b5cdc6dbcdabc5bc48a5d3831ee3758f24d0c72468d64e6449",
+      "sha256": "4efb3b17b4ca84b5cdc6dbcdabc5bc48a5d3831ee3758f24d0c72468d64e6449",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/v31_q0q3_a_h80_seed123_gate_089c5d2584.json",
+      "archive_member": "inputs/prist_project/runs/v3_1_spatial_diag/v31_q0q3_a_h80_seed123_gate/config.json",
+      "source_sha256": "089c5d25845e09c62fdbf4bea847642706a0c25cf17010ccdffbf1a0f53478e9",
+      "sha256": "089c5d25845e09c62fdbf4bea847642706a0c25cf17010ccdffbf1a0f53478e9",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/v31_q0q3_b_h80_seed123_gate_16437d67a4.json",
+      "archive_member": "inputs/prist_project/runs/v3_1_spatial_diag/v31_q0q3_b_h80_seed123_gate/config.json",
+      "source_sha256": "16437d67a4cadbeae9d06b85aa1d3d552ec44756edeb0649e71183ecb5eb10ad",
+      "sha256": "16437d67a4cadbeae9d06b85aa1d3d552ec44756edeb0649e71183ecb5eb10ad",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/b64_334_f4_seed123_long_2342b2f866.json",
+      "archive_member": "inputs/prist_project/runs/v32_long_controls/b64_334_f4_seed123_long/config.json",
+      "source_sha256": "2342b2f8668bab8683f5843831ad3d61769c4ee6bbc145caab5bb599502a4b53",
+      "sha256": "2342b2f8668bab8683f5843831ad3d61769c4ee6bbc145caab5bb599502a4b53",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/v31_b_q0only_h80_seed123_gate_270d5bab5d.json",
+      "archive_member": "inputs/prist_project/runs/v3_1_v30_bridge/v31_b_q0only_h80_seed123_gate/config.json",
+      "source_sha256": "270d5bab5d9ebf0ae90d2e0ad0da551fb5d4dd6efd9cc347945990258a63f081",
+      "sha256": "270d5bab5d9ebf0ae90d2e0ad0da551fb5d4dd6efd9cc347945990258a63f081",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/p1_riscoord_direct_h80_seed123_long_1dd1fa37d0.json",
+      "archive_member": "inputs/prist_project/runs/v32_long_controls/p1_riscoord_direct_h80_seed123_long/config.json",
+      "source_sha256": "1dd1fa37d03dd40087153143342e6556e15ad7a1c561a964ced0152381ed2594",
+      "sha256": "1dd1fa37d03dd40087153143342e6556e15ad7a1c561a964ced0152381ed2594",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/S3_se_ff5e7808aa.json",
+      "archive_member": "inputs/prist_project/runs/spatial_modules/s2_s3_modules_seed123/runs/S3_se/config.json",
+      "source_sha256": "ff5e7808aadd247f3d8e25f402ed313dbcfda7beb9da11a3732c6d3a6d74d0d9",
+      "sha256": "ff5e7808aadd247f3d8e25f402ed313dbcfda7beb9da11a3732c6d3a6d74d0d9",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/S23_multiscale_se_e4c076090d.json",
+      "archive_member": "inputs/prist_project/runs/spatial_modules/s2_s3_modules_seed123/runs/S23_multiscale_se/config.json",
+      "source_sha256": "e4c076090df0c3402b363db78e76e1d8ae9d7b8c597c0eebff24fc18599406f9",
+      "sha256": "e4c076090df0c3402b363db78e76e1d8ae9d7b8c597c0eebff24fc18599406f9",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/T4_curvature_621761f13a.json",
+      "archive_member": "inputs/prist_project/runs/temporal_modules/t1_t4_modules_seed123/runs/T4_curvature/config.json",
+      "source_sha256": "621761f13adf64217eb5f17090e89622e8edd99e5c8c4ca7fc36ce4a9635ddd1",
+      "sha256": "621761f13adf64217eb5f17090e89622e8edd99e5c8c4ca7fc36ce4a9635ddd1",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/d1_riscoord_direct_h80_332_f1_seed123_long_9caad62f6a.json",
+      "archive_member": "inputs/prist_project/runs/v32_combined_long/d1_riscoord_direct_h80_332_f1_seed123_long/config.json",
+      "source_sha256": "9caad62f6a6e7684a80fba1aaa1661d6bc62a73ad2929d36427b4da47980a141",
+      "sha256": "9caad62f6a6e7684a80fba1aaa1661d6bc62a73ad2929d36427b4da47980a141",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/v32_b_stable_h80_seed123_gate5_de9d04839f.json",
+      "archive_member": "inputs/prist_project/runs/v3_2_spatial_dev/v32_b_stable_h80_seed123_gate5/config.json",
+      "source_sha256": "de9d04839fba33638dea883b6b454e0860b237e620660c057b3461829ebe5347",
+      "sha256": "de9d04839fba33638dea883b6b454e0860b237e620660c057b3461829ebe5347",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/v32_c_attn_nocoord_h80_seed123_gate5_62a3ea5bde.json",
+      "archive_member": "inputs/prist_project/runs/v3_2_spatial_mechanism/v32_c_attn_nocoord_h80_seed123_gate5/config.json",
+      "source_sha256": "62a3ea5bde7806793aecc08b3afef65ae63b0c9539421f657febd4c836234266",
+      "sha256": "62a3ea5bde7806793aecc08b3afef65ae63b0c9539421f657febd4c836234266",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/spatial_se_only_seed123_dev4096_97c74a3425.json",
+      "archive_member": "inputs/prist_project/runs/paper_spatial_se_only_multiseed_v1/seed123/spatial_se_only_seed123_dev4096/config.json",
+      "source_sha256": "97c74a3425c752621d50ae6338468ba69d5ca9fdbe0d60dba120befaef2bb920",
+      "sha256": "97c74a3425c752621d50ae6338468ba69d5ca9fdbe0d60dba120befaef2bb920",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/v31_mobility_c_cuda_smoke_a46de792d5.json",
+      "archive_member": "inputs/prist_project/runs/v3_1_dev/v31_mobility_c_cuda_smoke/config.json",
+      "source_sha256": "a46de792d5456b44e8aa6fbc0a8f624662877ed1d12d6117688bca642150e29a",
+      "sha256": "a46de792d5456b44e8aa6fbc0a8f624662877ed1d12d6117688bca642150e29a",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/v31_mobility_full_cuda_amp_smoke_5412290bbb.json",
+      "archive_member": "inputs/prist_project/runs/v3_1_dev/v31_mobility_full_cuda_amp_smoke/config.json",
+      "source_sha256": "5412290bbb9bbbe5704b8ea6f7b04d33593f3c0ef8cd89b9c7044dcad5ea90f4",
+      "sha256": "5412290bbb9bbbe5704b8ea6f7b04d33593f3c0ef8cd89b9c7044dcad5ea90f4",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/v32_b_coord_h80_seed123_gate5_761a423a2e.json",
+      "archive_member": "inputs/prist_project/runs/v3_2_spatial_mechanism/v32_b_coord_h80_seed123_gate5/config.json",
+      "source_sha256": "761a423a2e52887b4e1278585b21b5331a9cc3a9876c85919f690279d517239d",
+      "sha256": "761a423a2e52887b4e1278585b21b5331a9cc3a9876c85919f690279d517239d",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/D1_cosine_100_seed123_dev4096_47a4736c48.json",
+      "archive_member": "inputs/prist_project/runs/formal_spatial_ablation_dev4096_seed123/D1_cosine_100_seed123_dev4096/config.json",
+      "source_sha256": "47a4736c48fcf93f36241e68e5114b3e675e6480c1b181284513d7fc76281e31",
+      "sha256": "47a4736c48fcf93f36241e68e5114b3e675e6480c1b181284513d7fc76281e31",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/v32_c_attn_h80_seed123_gate5_5fd7db376b.json",
+      "archive_member": "inputs/prist_project/runs/v3_2_spatial_dev/v32_c_attn_h80_seed123_gate5/config.json",
+      "source_sha256": "5fd7db376b06311fadfeeb194d9e950cd750e5f62b26c184b566eb64d7071515",
+      "sha256": "5fd7db376b06311fadfeeb194d9e950cd750e5f62b26c184b566eb64d7071515",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/S3_cosine_seed123_608d6eec3e.json",
+      "archive_member": "inputs/prist_project/runs/protocol_screen/s3_scheduler_seed123/S3_cosine_seed123/config.json",
+      "source_sha256": "608d6eec3e87297e834686d868468321369275c967d148d2d40cd7f1b55ed47d",
+      "sha256": "608d6eec3e87297e834686d868468321369275c967d148d2d40cd7f1b55ed47d",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/spatial_se_only_seed456_dev4096_d4d4fd169a.json",
+      "archive_member": "inputs/prist_project/runs/paper_spatial_se_only_multiseed_v1/seed456/spatial_se_only_seed456_dev4096/config.json",
+      "source_sha256": "d4d4fd169a2aa6d3555dcbf5c757dea5f8f72fef75a7ff66f16d193d9f64cb79",
+      "sha256": "d4d4fd169a2aa6d3555dcbf5c757dea5f8f72fef75a7ff66f16d193d9f64cb79",
+      "transformed": true
+    },
+    {
+      "path": "experiments/archived_configs/T2_final_s3_cosine_seed123_ca3b5b29fd.json",
+      "archive_member": "inputs/prist_project/runs/final_temporal_validation/T2_final_s3_cosine_seed123/config.json",
+      "source_sha256": "ca3b5b29fd19ae9fbc4f668da7f5ce3f133f00a5fb79995b45df6c469a589535",
+      "sha256": "ca3b5b29fd19ae9fbc4f668da7f5ce3f133f00a5fb79995b45df6c469a589535",
+      "transformed": true
+    },
+    {
+      "path": "experiments/frozen_dp.json",
+      "archive_member": "inputs/prist_project/runs/e2e_dataeff_test_v1/meta/frozen_models.json",
+      "source_sha256": "b8a5a861f972c6bb0a42a147b1121bd2278a7c2ada0e091366d7e44cef125298",
+      "sha256": "62244e8ed62fceced5500cbf9d255d02a2c5c79b24cd0841389db35141af9e20",
+      "transformed": true
+    },
+    {
+      "path": "experiments/frozen_l.json",
+      "archive_member": "inputs/lite_assets/prist_ris_lite_school_freeze.json",
+      "source_sha256": "71343e201d7ea479b3690e332fb5f1b00b3e36f4cd5165db2f3f1132c1e1bd9a",
+      "sha256": "fab457af15344a0247ebc95d92bfc2868f80cb47249724f2fa1937f745d8de68",
+      "transformed": true
+    }
+  ]
+}

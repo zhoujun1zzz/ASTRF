@@ -1,0 +1,38 @@
+[
+  {
+    "file": "astrf/configs/training/ASTRF-D_seed123.json",
+    "sha256": "bdee39a89637147f8cf49a22955a174f469f5656d33b6166e22b036db60d82f9"
+  },
+  {
+    "file": "astrf/configs/training/ASTRF-D_seed456.json",
+    "sha256": "2b59080270af2b0b49ed5c7010821f29099deb2c5991911cb41c9bc2b2396bc2"
+  },
+  {
+    "file": "astrf/configs/training/ASTRF-D_seed789.json",
+    "sha256": "928833a907f22a90eb28c04e2ab9bf93b9c6bf61dc1f86237711c1e984e6478f"
+  },
+  {
+    "file": "astrf/configs/training/ASTRF-P_seed123.json",
+    "sha256": "04a8d518bfcb75d06c89996da402dabfb09d6aece2d8c89e348b744ff3cf9016"
+  },
+  {
+    "file": "astrf/configs/training/ASTRF-P_seed456.json",
+    "sha256": "3a2132e02d88d88115ce7d3c54edb3bf72b1b1fd80d680a3f4f28774c2798896"
+  },
+  {
+    "file": "astrf/configs/training/ASTRF-P_seed789.json",
+    "sha256": "c1e6fc47319f2680ade47a5b50813385c38b27736d535e8360e7eca12c58b316"
+  },
+  {
+    "file": "astrf/configs/training/ASTRF-L_seed123.json",
+    "sha256": "e71ef8c5c59a3cd165b206418aedf451728a852cf74794f6f1fe2e120d618447"
+  },
+  {
+    "file": "astrf/configs/training/ASTRF-L_seed456.json",
+    "sha256": "41b0784634ca52887d840fc69dd8d07f8302223f279d1a6dd7f483562b2c6da1"
+  },
+  {
+    "file": "astrf/configs/training/ASTRF-L_seed789.json",
+    "sha256": "9470359d09ef4b418daebe670c7b62343e94e1ef6124a00c49ef17c48f7424a8"
+  }
+]

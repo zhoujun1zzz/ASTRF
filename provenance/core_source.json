@@ -1,0 +1,127 @@
+{
+  "upstream_repository": "https://github.com/zhoujun1zzz/PriST-RIS",
+  "reference_commit": "93a89da21cb8014392bd892f1fde2a66ce930225",
+  "verification": "All copied package files match the archived normalized source hashes. Final D/P server freeze comparison pending.",
+  "files": [
+    {
+      "path": "prist_ris/__init__.py",
+      "sha256": "305e62ca8586524cb2dd1687da23dbb0aa477119044ba0bbec9775d2ac97cf67",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/__init__.py"
+    },
+    {
+      "path": "prist_ris/anchor_cache.py",
+      "sha256": "12e4e317af72cb917fb8d9083dc64eff1930c9fd31978261262a8600097555fc",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/anchor_cache.py"
+    },
+    {
+      "path": "prist_ris/checkpoint.py",
+      "sha256": "8ba04078d1cec2f4d0393fa6c00ab3fbf8ccc7ca4a9780053d8683436c0966da",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/checkpoint.py"
+    },
+    {
+      "path": "prist_ris/cli.py",
+      "sha256": "eb978fc948dc3c63032b335cd081b0b18805a046469f42f86e14da586214f285",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/cli.py"
+    },
+    {
+      "path": "prist_ris/complexity.py",
+      "sha256": "87a9cf7482fa49748f5e6b03b71a0c538738691497517bfdf0b170381a4eb21a",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/complexity.py"
+    },
+    {
+      "path": "prist_ris/contracts.py",
+      "sha256": "00087f1efbbeb41c54deb593b5dc7f15811855c0fd4563948d54dd6f46384ec9",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/contracts.py"
+    },
+    {
+      "path": "prist_ris/data.py",
+      "sha256": "89aead7702106010ba150c223f79b4b4e4ad7b8c0b6851e054051aa915bf2b93",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/data.py"
+    },
+    {
+      "path": "prist_ris/diagnostics.py",
+      "sha256": "17f846afb64c7339ee084b98352fa48670c49467219da7c83caa5ad738605dd4",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/diagnostics.py"
+    },
+    {
+      "path": "prist_ris/engine.py",
+      "sha256": "b58b545681cf7cbc762785ba99c4a1aa61c9f405262a8080abdf3d2d4e9f3586",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/engine.py"
+    },
+    {
+      "path": "prist_ris/experiments.py",
+      "sha256": "c874e272d552f54d51c6b7894db42a3f03d32295201911e23ee6bf5bb3659574",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/experiments.py"
+    },
+    {
+      "path": "prist_ris/lite_screening.py",
+      "sha256": "8813442594e3d51b5b3a4ec411af919a1f5090a5b65991b2479c8082c757c730",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/lite_screening.py"
+    },
+    {
+      "path": "prist_ris/manifests.py",
+      "sha256": "6255d64423de18145548f831ce09e55b0eb012c7e38a4e48170215794dce9ec7",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/manifests.py"
+    },
+    {
+      "path": "prist_ris/metrics.py",
+      "sha256": "ea5295f3b102652cbc7a42bc4f25219b3055f1adaf508f564251a2047ff1c058",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/metrics.py"
+    },
+    {
+      "path": "prist_ris/models.py",
+      "sha256": "3a54e58aeb53e595b0139cabd44a68923d3ac0a9164c3f498c86ecb54dafcb2e",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/models.py"
+    },
+    {
+      "path": "prist_ris/objectives.py",
+      "sha256": "485bf6f1edd7296b4890a58ac3e336b1748e1e284e329a4ced80ab03a4dd284c",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/objectives.py"
+    },
+    {
+      "path": "prist_ris/paper_matrix.py",
+      "sha256": "1159ec389e26a7858f11bfa403c631709fa887a081b94bbfa81b48f9f5a8e51d",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/paper_matrix.py"
+    },
+    {
+      "path": "prist_ris/prior.py",
+      "sha256": "918e80af45bb9167f5dbb59210ef0b0de7cca344d57939622569e69d73a81b3b",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/prior.py"
+    },
+    {
+      "path": "prist_ris/screening.py",
+      "sha256": "5338890a3478dc3d69bfbf555d2ab87c4359cc1a0c7a05b6a7c07fb5eafcc7e9",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/screening.py"
+    },
+    {
+      "path": "prist_ris/temporal_audit.py",
+      "sha256": "46db7e69d51100a87837800ac8e5c55f0640d53b023ca04a87bdc2909aeb1459",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/temporal_audit.py"
+    },
+    {
+      "path": "prist_ris/temporal_lite.py",
+      "sha256": "41c91b62aec9d16e27e8b66b0427f11958a4389538db2f5a0b58c6f42f3d2d42",
+      "normalization": "UTF-8 LF",
+      "upstream_path": "prist_ris/temporal_lite.py"
+    }
+  ]
+}

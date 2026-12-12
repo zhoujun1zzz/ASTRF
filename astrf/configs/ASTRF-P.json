@@ -1,0 +1,59 @@
+{
+  "variant": "ASTRF-P",
+  "status": "manuscript_derived_pending_formal_checkpoint_comparison",
+  "uses_ridge": true,
+  "expected_neural_parameters": 4668656,
+  "ridge_real_parameter_equivalents": 65536,
+  "spatial_model": {
+    "domain": "mobility",
+    "final_refine_blocks": 1,
+    "temporal_rank": 2,
+    "spatial_multiscale_supervision": false,
+    "spatial_channel_attention": "se",
+    "backbone_ris_coordinate_enabled": true,
+    "backbone_ris_coordinate_mode": "direct_add",
+    "backbone_antenna_index_enabled": false,
+    "attention_enabled": false,
+    "attention_ris_coordinate_enabled": false,
+    "attention_antenna_index_enabled": false,
+    "spatial_residual_style": "scaled_true_residual",
+    "temporal_mode": "trend",
+    "temporal_base_mode": "linear_trend",
+    "hidden": 80,
+    "blocks_per_stage": [
+      3,
+      3,
+      2
+    ],
+    "temporal_hidden": 80,
+    "temporal_residual": true,
+    "model_key": "prist_ris_b",
+    "temporal_learned_residual_enabled": false
+  },
+  "temporal_model": {
+    "domain": "mobility",
+    "final_refine_blocks": 1,
+    "temporal_rank": 2,
+    "spatial_multiscale_supervision": false,
+    "spatial_channel_attention": "se",
+    "backbone_ris_coordinate_enabled": true,
+    "backbone_ris_coordinate_mode": "direct_add",
+    "backbone_antenna_index_enabled": false,
+    "attention_enabled": false,
+    "attention_ris_coordinate_enabled": false,
+    "attention_antenna_index_enabled": false,
+    "spatial_residual_style": "scaled_true_residual",
+    "temporal_mode": "trend",
+    "temporal_base_mode": "linear_trend",
+    "hidden": 80,
+    "blocks_per_stage": [
+      3,
+      3,
+      2
+    ],
+    "temporal_hidden": 80,
+    "temporal_residual": true,
+    "model_key": "prist_ris_full",
+    "temporal_learned_residual_enabled": true
+  }
+}

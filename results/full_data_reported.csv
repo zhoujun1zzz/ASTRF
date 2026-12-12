@@ -1,0 +1,17 @@
+method,metric,mean_db,sample_sd_db,n_seeds,n_test
+Ridge-Linear,Overall,-8.726,,1,9000
+Ridge-Linear,Anchors,-16.917,,1,9000
+Ridge-Linear,Interpolation,-13.700,,1,9000
+Ridge-Linear,Extrapolation,-4.694,,1,9000
+EDSR,Overall,-18.360,0.097,3,9000
+EDSR,Anchors,-20.442,0.106,3,9000
+EDSR,Interpolation,-20.506,0.108,3,9000
+EDSR,Extrapolation,-15.878,0.092,3,9000
+LPAN,Overall,-19.695,0.095,3,9000
+LPAN,Anchors,-22.080,0.113,3,9000
+LPAN,Interpolation,-21.684,0.109,3,9000
+LPAN,Extrapolation,-17.167,0.084,3,9000
+ASTRF-D,Overall,-19.951,0.085,3,9000
+ASTRF-D,Anchors,-22.447,0.143,3,9000
+ASTRF-D,Interpolation,-22.067,0.130,3,9000
+ASTRF-D,Extrapolation,-17.344,0.088,3,9000

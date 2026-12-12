@@ -1,0 +1,31 @@
+{
+  "domain": "mobility",
+  "model_key": "prist_ris_c",
+  "mode": "smoke",
+  "seed": 123,
+  "hidden": 80,
+  "blocks_per_stage": [
+    3,
+    3,
+    4
+  ],
+  "final_refine_blocks": 4,
+  "temporal_rank": 2,
+  "temporal_residual": true,
+  "coordinate_enabled": null,
+  "temporal_mode": "trend",
+  "learning_rate": 0.0005,
+  "weight_decay": 1e-05,
+  "epochs": 1,
+  "min_epochs": 40,
+  "patience": 15,
+  "grad_clip": 1.0,
+  "charbonnier_weight": 0.05,
+  "amp": false,
+  "target_blocks": [
+    0,
+    3
+  ],
+  "adaptation": "full",
+  "architecture_version": "3.1"
+}

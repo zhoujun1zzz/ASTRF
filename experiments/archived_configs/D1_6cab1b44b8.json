@@ -1,0 +1,41 @@
+{
+  "domain": "mobility",
+  "model_key": "prist_ris_b",
+  "mode": "dev",
+  "seed": 123,
+  "hidden": 80,
+  "blocks_per_stage": [
+    3,
+    3,
+    2
+  ],
+  "final_refine_blocks": 1,
+  "temporal_rank": 2,
+  "temporal_residual": true,
+  "coordinate_enabled": null,
+  "backbone_ris_coordinate_enabled": false,
+  "backbone_antenna_index_enabled": false,
+  "backbone_ris_coordinate_mode": "off",
+  "attention_enabled": false,
+  "attention_ris_coordinate_enabled": false,
+  "attention_antenna_index_enabled": false,
+  "observed_dense_attention_heads": 4,
+  "spatial_residual_style": "scaled_true_residual",
+  "temporal_mode": "trend",
+  "learning_rate": 0.0005,
+  "weight_decay": 1e-05,
+  "epochs": 30,
+  "min_epochs": 31,
+  "patience": 15,
+  "grad_clip": 1.0,
+  "charbonnier_weight": 0.05,
+  "amp": false,
+  "target_blocks": [
+    0,
+    3
+  ],
+  "adaptation": "full",
+  "architecture_version": "3.2",
+  "spatial_protocol_version": "physical_stable_residual_position_v3",
+  "position_semantics_version": "physical_ris_decoupled_v1"
+}

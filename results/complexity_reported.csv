@@ -1,0 +1,5 @@
+method,mean_nmse_db,sample_sd_db,parameters_million,gmacs
+ASTRF-D,-19.951,0.085,4.668,57.001
+ASTRF-P,-19.922,0.054,4.734,57.014
+ASTRF-L,-19.347,0.036,0.757,6.822
+LPAN,-19.695,0.095,2.394,12.229
