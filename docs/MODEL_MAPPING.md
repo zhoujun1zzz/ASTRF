@@ -10,8 +10,8 @@ The wrapper retains one spatial backbone and one temporal core. For the Direct
 route, the formal deployment uses a separately trained Direct spatial checkpoint
 and the temporal modules from the full temporal checkpoint. For the Prior route,
 the formal temporal checkpoint can also contain the frozen spatial parameters.
-Exact checkpoint import will be implemented against the retrieved manifests;
-do not load full checkpoint dictionaries directly into the wrapper.
+Use `astrf.inference` with the exported v1.0.0 / v1.1.0 weights instead of
+loading raw training checkpoints directly into the wrapper.
 
 All variants use a 16x16 RIS grid, 64 BS antennas, pilot blocks q0/q3, two complex
 bases, direct-add RIS coordinates, gated SE in the spatial residual blocks, no
@@ -22,6 +22,5 @@ to non-pilot blocks; the anchors are retained.
 `ASTRF-L` corresponds to the final **Prior-assisted** lightweight model. The
 later Lite-Direct ablation is a different configuration and is not ASTRF-L.
 
-The JSON architecture presets were reconstructed from the manuscript and the
-archived model definitions. They are not exported formal run configurations;
-the release audit must compare them to the final checkpoints before publication.
+The JSON architecture presets align with the manuscript definitions and the
+exported v1.0.0 / v1.1.0 checkpoints.
