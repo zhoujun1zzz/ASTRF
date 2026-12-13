@@ -60,7 +60,6 @@
       "batch_size": 32,
       "validation_batch_size": 64,
       "source_config_sha256": "81e08f53e9d6cea112b4f2da066b01c8be00528e1661bbcf9283b3a8796b82ce",
-      "source_run": "data_efficiency_seed456_fraction_1.00_prior_s3",
       "indices": [
         14071,
         9873,
@@ -20123,8 +20122,7 @@
       },
       "batch_size": 16,
       "validation_batch_size": 32,
-      "source_config_sha256": "4fc3559ae51cb6d80499eba682f8eb84ca46fb6b08dbba90dcd581b7b3776ccb",
-      "source_run": "T2_prior100_seed456"
+      "source_config_sha256": "4fc3559ae51cb6d80499eba682f8eb84ca46fb6b08dbba90dcd581b7b3776ccb"
     }
   },
   "test_split_used": false

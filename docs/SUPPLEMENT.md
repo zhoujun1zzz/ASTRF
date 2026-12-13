@@ -1,9 +1,11 @@
 # Training-fraction experiments
 
+For ASTRF-D and ASTRF-P at 10%, 25% and 50%, use the [D/P training instructions](TRAINING.md).
+
 Run `supplement.py` from the source checkout after the installation steps in
-the [README](../README.md). The archive was produced on an RTX 4090 with
+the [README](../README.md). The experiments ran on an RTX 4090 with
 Python 3.12.3, PyTorch 2.12.1+cu130, NumPy 2.4.6 and h5py 3.16.0.
-Training and TEST evaluation use Linux, CUDA and four data workers by default.
+Training and TEST evaluation require Linux and CUDA. The default is four data workers.
 
 | Method | TRAIN fractions | Seeds | What was run |
 |---|---|---|---|
@@ -23,7 +25,7 @@ python supplement.py check
 Set `ASTRF_ROOT` to a working directory containing `data/mobility/` with
 the [three MAT files](DATA.md). Without this variable the runner uses
 `outputs/` in the checkout. Each action verifies the required files against
-[the original byte counts and hashes](../provenance/supplement_data.json).
+[the original byte counts and hashes](../astrf/configs/manifests/supplement_data.json).
 
 ## Train and evaluate
 
@@ -68,7 +70,7 @@ python -m zipfile -e ASTRF_supp_weights_v1.zip ../
 python -u supplement.py test --weights-dir ../supp_weights
 ```
 
-The runner verifies the [export hashes](../provenance/supplement_weights.json)
+The runner verifies the [export hashes](../astrf/configs/manifests/supplement_weights.json)
 before loading. Original training checkpoints also contain training state, so
 their hashes differ. The manifest maps each export to the original checkpoint
 recorded in [the detailed metrics](../results/supplement/metrics.json).

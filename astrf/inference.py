@@ -8,10 +8,10 @@ import torch
 
 from .checkpoints import load_inference_model
 from .presets import VARIANTS
-from prist_ris.data import make_loader
-from prist_ris.engine import evaluate
-from prist_ris.models import canonical_batch
-from prist_ris.prior import RidgePrior
+from .core.data import make_loader
+from .core.engine import evaluate
+from .core.models import canonical_batch
+from .core.prior import RidgePrior
 
 
 def main():
@@ -31,7 +31,12 @@ def main():
     if args.action == 'evaluate' and args.data_root is None:
         parser.error('evaluate requires --data-root')
     torch.set_num_threads(args.threads)
-    manifest = json.loads((args.weights_dir/'manifest.json').read_text(encoding='utf-8'))
+    manifest_path = args.weights_dir / 'manifest.json'
+    if not manifest_path.is_file():
+        parser.error('Missing manifest.json. For the v1.1.0 supplement use supplement.py test.')
+    manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
+    if 'weights' not in manifest:
+        parser.error('Expected a full-data or local export manifest. For v1.1.0 use supplement.py test.')
     rows = [r for r in manifest['weights'] if r['variant']==args.variant and r['seed']==args.seed]
     if len(rows) != 1:
         raise ValueError('Expected one manifest entry for the selected variant and seed')
@@ -68,6 +73,8 @@ def main():
                                  seed=args.seed,shuffle=False,allow_test=args.split=='test')
             output = evaluate(model,loader,device,prior=prior,target_blocks=None)
             output.update(synthetic_only=False,split=args.split)
+    if 'fraction' in meta:
+        output['training_fraction'] = meta['fraction']
     print(json.dumps(dict(variant=args.variant,seed=args.seed,trained_weights_loaded=True,
                           checkpoint_sha256=row['sha256'],**output),indent=2))
 

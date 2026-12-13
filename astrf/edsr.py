@@ -1,4 +1,4 @@
-"""Task-adapted EDSR, extracted unchanged from the archived baseline runner."""
+"""EDSR adapted to reconstruct six channel blocks jointly."""
 from __future__ import annotations
 import torch
 from torch import nn

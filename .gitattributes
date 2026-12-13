@@ -1,0 +1,5 @@
+# Keep the LPAN source hashes and subset manifests stable across Git clients.
+*.py text eol=lf
+*.json text eol=lf
+*.npz binary
+*.png binary

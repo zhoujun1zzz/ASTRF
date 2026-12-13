@@ -1,4 +1,4 @@
-"""Portable entry point for archived EDSR/LPAN training and Ridge-Linear evaluation."""
+"""Entry point for EDSR/LPAN training and Ridge-Linear evaluation."""
 import argparse
 from importlib.resources import files
 import json
@@ -7,10 +7,10 @@ from pathlib import Path
 import torch
 
 from . import baseline_core as core
-from prist_ris.data import make_loader
-from prist_ris.prior import RidgePrior
-from prist_ris.models import linear_trend_non_pilot
-from prist_ris.engine import evaluate
+from .core.data import make_loader
+from .core.prior import RidgePrior
+from .core.models import linear_trend_non_pilot
+from .core.engine import evaluate
 
 
 class RidgeLinear(torch.nn.Module):
@@ -25,7 +25,7 @@ class RidgeLinear(torch.nn.Module):
 def read_config(method,fraction,seed):
     path = files('astrf').joinpath(f'configs/baselines/{method}_f{fraction:03d}_s{seed}.json')
     if not path.is_file():
-        raise ValueError('No archived recipe for this case; supplementary experiments need separate configs')
+        raise ValueError('No archived recipe for this case. See docs/BASELINES.md for supported combinations.')
     return json.loads(path.read_text())
 
 
@@ -65,7 +65,7 @@ def main():
     if args.action=='train':
         if config['amp'] and device.type!='cuda':
             parser.error('This formal EDSR recipe requires CUDA AMP')
-        manifest = args.repository_root/'experiments/subsets'/f'data_efficiency_seed{args.seed}.json'
+        manifest = args.repository_root/'assets/subsets'/f'data_efficiency_seed{args.seed}.json'
         indices = core.get_indices(manifest,args.seed,args.fraction/100)
         digest = core.hashlib.sha256(core.np.asarray(indices,dtype='<i8').tobytes()).hexdigest()
         if digest!=config['indices_sha256']:

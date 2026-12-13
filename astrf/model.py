@@ -1,14 +1,10 @@
-"""Compose the archived spatial and temporal modules without changing their math.
-
-The constructor creates untrained modules. Use astrf.checkpoints for verified
-compact inference weights exported from the formal server checkpoints.
-"""
+"""ASTRF inference graph combining spatial and temporal recovery."""
 from __future__ import annotations
 
 import torch
 from torch import nn
 
-from prist_ris.models import build_model
+from .core.models import build_model
 from .presets import read_preset
 
 
@@ -33,7 +29,6 @@ class ASTRF(nn.Module):
         # Only the trained temporal modules are needed after spatial recovery.
         self.temporal.backbone = nn.Identity()
         self.temporal.prior_encoder = None
-        self.temporal.observed_dense_attention = None
         self.temporal.anchor_refiners = nn.ModuleList()
         self.temporal.anchor_heads = nn.ModuleList()
 

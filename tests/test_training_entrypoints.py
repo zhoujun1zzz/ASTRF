@@ -9,8 +9,8 @@ import torch
 from astrf.training import read_recipe, training_config
 from astrf.baselines import read_config, RidgeLinear
 from astrf.baseline_core import get_indices, lpan_batch, model_output, training_loss
-from prist_ris.models import canonical_batch, build_model
-from prist_ris.engine import configure_adaptation
+from astrf.core.models import canonical_batch, build_model
+from astrf.core.engine import configure_adaptation
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -37,7 +37,7 @@ def test_all_baseline_subset_orders_match_recorded_hashes():
         for fraction in fractions:
             for seed in [123,456,789]:
                 config=read_config(method,fraction,seed)
-                indices=get_indices(ROOT/'experiments/subsets'/f'data_efficiency_seed{seed}.json',seed,fraction/100)
+                indices=get_indices(ROOT/'assets/subsets'/f'data_efficiency_seed{seed}.json',seed,fraction/100)
                 assert hashlib.sha256(np.asarray(indices,dtype='<i8').tobytes()).hexdigest()==config['indices_sha256']
     with pytest.raises(ValueError,match='No archived recipe'):
         read_config('edsr',25,123)

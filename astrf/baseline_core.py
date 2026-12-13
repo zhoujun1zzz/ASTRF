@@ -1,4 +1,4 @@
-"""Archived baseline computations and training loop; see baseline_source.json."""
+"""EDSR and LPAN training and evaluation."""
 
 from __future__ import annotations
 
@@ -76,7 +76,7 @@ def training_loss(method: str, output: tuple[torch.Tensor, ...], target: torch.T
     return loss
 
 def evaluate(model: nn.Module, method: str, loader: object, device: torch.device) -> dict[str, object]:
-    from prist_ris.metrics import PerQueryMetricAccumulator
+    from .core.metrics import PerQueryMetricAccumulator
 
     model.eval()
     acc = PerQueryMetricAccumulator(tuple(range(6)))
@@ -120,7 +120,7 @@ def get_indices(path: Path, seed: int, fraction: float) -> list[int]:
     return selected
 
 def run_case(args: argparse.Namespace, case: Case, device: torch.device) -> None:
-    from prist_ris.data import make_loader
+    from .core.data import make_loader
 
     run_dir = args.output_root / "runs" / case.name
     run_dir.mkdir(parents=True, exist_ok=True)

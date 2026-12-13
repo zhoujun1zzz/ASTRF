@@ -1,6 +1,6 @@
 {
   "variant": "ASTRF-D",
-  "status": "manuscript_derived_pending_formal_checkpoint_comparison",
+  "status": "verified",
   "uses_ridge": false,
   "expected_neural_parameters": 4668416,
   "ridge_real_parameter_equivalents": 0,

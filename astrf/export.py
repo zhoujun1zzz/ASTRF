@@ -10,8 +10,8 @@ import torch
 
 from .model import ASTRF
 from .presets import VARIANTS
-from prist_ris.engine import require_checkpoint_contract
-from prist_ris.models import build_model, canonical_batch
+from .core.engine import require_checkpoint_contract
+from .core.models import build_model, canonical_batch
 
 
 def read_training_state(path):
@@ -40,6 +40,19 @@ def main():
     for state in [spatial,temporal]:
         if state['training_config']['seed']!=args.seed:
             raise ValueError('Requested seed differs from trained checkpoint')
+    specs = []
+    for stage, state in [('spatial', spatial), ('temporal', temporal)]:
+        path = args.run_root / stage / 'paper_experiment_spec.json'
+        if path.exists():
+            spec = json.loads(path.read_text(encoding='utf-8'))
+            encoded = json.dumps(spec, sort_keys=True, separators=(',', ':')).encode()
+            if hashlib.sha256(encoded).hexdigest() != state['experiment_spec_hash']:
+                raise ValueError('Run metadata does not match checkpoint')
+            if spec['variant'] != args.variant or spec['seed'] != args.seed or spec['stage'] != stage:
+                raise ValueError('Run metadata does not match export request')
+            specs.append((spec['fraction'], spec.get('indices_sha256')))
+    if specs and (len(specs) != 2 or specs[0] != specs[1]):
+        raise ValueError('Spatial and temporal stages must share the same training subset')
     model=ASTRF(args.variant).eval()
     if spatial['model_config']['model_key']!=model.spatial.config.model_key:
         raise ValueError('Requested route differs from spatial checkpoint')
@@ -55,13 +68,15 @@ def main():
     ridge=temporal['prior_metadata']['sha256'] if model.uses_prior else None
     payload=dict(schema='astrf.inference.v1',variant=args.variant,seed=args.seed,source_sha256=sources,
                  ridge_sha256=ridge,model_state=model.state_dict())
+    if specs:
+        payload['fraction'], payload['indices_sha256'] = specs[0]
     # Exclusive directory creation prevents overwriting an existing release bundle.
     args.output.mkdir(parents=True,exist_ok=False)
     filename=f'{args.variant}_seed{args.seed}.pth'
     torch.save(payload,args.output/filename)
     row={k:v for k,v in payload.items() if k not in ['schema','model_state']}
     row.update(file=filename,sha256=hashlib.sha256((args.output/filename).read_bytes()).hexdigest(),
-               origin='local export; paper-checkpoint identity has not been certified by this command')
+               origin='local training')
     (args.output/'manifest.json').write_text(json.dumps({'schema':'astrf.inference_manifest.v1','weights':[row]},indent=2),encoding='utf-8')
     print(json.dumps(row,indent=2))
 

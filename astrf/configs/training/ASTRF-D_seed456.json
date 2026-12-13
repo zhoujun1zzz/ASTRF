@@ -60,7 +60,6 @@
       "batch_size": 32,
       "validation_batch_size": 64,
       "source_config_sha256": "28d72108ea17f163b7ae1a645d86d1e41d8034b98faa6c48522ac6bde7186ae8",
-      "source_run": "direct_s3_seed456_full",
       "indices": null
     },
     "temporal": {
@@ -122,8 +121,7 @@
       },
       "batch_size": 16,
       "validation_batch_size": 32,
-      "source_config_sha256": "4fc3559ae51cb6d80499eba682f8eb84ca46fb6b08dbba90dcd581b7b3776ccb",
-      "source_run": "T2_direct_full_seed456"
+      "source_config_sha256": "4fc3559ae51cb6d80499eba682f8eb84ca46fb6b08dbba90dcd581b7b3776ccb"
     }
   },
   "test_split_used": false

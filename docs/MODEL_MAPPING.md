@@ -1,26 +1,31 @@
-# Model and checkpoint mapping
+# Model architecture and checkpoints
 
-| Paper name | Spatial core | Temporal core |
+The [ASTRF wrapper](../astrf/model.py) combines two stages. The [spatial
+backbone and temporal modules](../astrf/core/models.py) operate on the
+physical RIS grid. See [data layout](DATA.md) for the input and output axes.
+
+| Variant | Spatial recovery | Temporal recovery |
 |---|---|---|
-| ASTRF-D | `prist_ris_a`, width 80, blocks (3,3,2) | Trained temporal part of `prist_ris_full`, width 80 |
-| ASTRF-P | `prist_ris_b`, width 80, blocks (3,3,2), Ridge | `prist_ris_full`, width 80 |
-| ASTRF-L | `prist_ris_b`, width 32, blocks (5,2,1), Ridge | `prist_ris_full`, width 24, no post-core refiner |
+| [ASTRF-D](../astrf/configs/ASTRF-D.json) | Direct, width 80 | Width 80 with residual refinement |
+| [ASTRF-P](../astrf/configs/ASTRF-P.json) | Ridge-assisted, width 80 | Width 80 with residual refinement |
+| [ASTRF-L](../astrf/configs/ASTRF-L.json) | Ridge-assisted, width 32 | Width 24 without residual refinement |
 
-The wrapper retains one spatial backbone and one temporal core. For the Direct
-route, the formal deployment uses a separately trained Direct spatial checkpoint
-and the temporal modules from the full temporal checkpoint. For the Prior route,
-the formal temporal checkpoint can also contain the frozen spatial parameters.
-Use `astrf.inference` with the exported v1.0.0 / v1.1.0 weights instead of
-loading raw training checkpoints directly into the wrapper.
+Both pilot blocks enter the same spatial backbone. Three upsampling steps
+expand the RIS grid from 2 to 4, 8 and 16 columns. The spatial blocks use
+gated squeeze-and-excitation and add physical RIS coordinates at each
+resolution. Each pilot has its own output head.
 
-All variants use a 16x16 RIS grid, 64 BS antennas, pilot blocks q0/q3, two complex
-bases, direct-add RIS coordinates, gated SE in the spatial residual blocks, no
-observed-to-dense attention, and no antenna-index embedding. The two expansion
-heads jointly consume both pilot blocks. Temporal refinement is applied only
-to non-pilot blocks; the anchors are retained.
+The temporal module uses the two recovered anchors, their difference and the
+normalized query time. It combines a linear reference, a trend correction
+and two complex basis matrices. Only the four non-pilot blocks are predicted.
+The output retains both anchors.
 
-`ASTRF-L` corresponds to the final **Prior-assisted** lightweight model. The
-later Lite-Direct ablation is a different configuration and is not ASTRF-L.
+## Which loader should I use?
 
-The JSON architecture presets align with the manuscript definitions and the
-exported v1.0.0 / v1.1.0 checkpoints.
+- [v1.0.0](WEIGHTS.md) and local exports from `astrf.export` contain compact
+  ASTRF checkpoints with `manifest.json`. Use `python -m astrf.inference`.
+- [v1.1.0](SUPPLEMENT.md) contains ASTRF-L and EDSR state dictionaries at
+  10%, 25% and 50%. Use `python supplement.py test --weights-dir ../supp_weights`.
+
+The public variant name selects the complete pair of stages. Serialized
+model keys are retained for compatibility with the training checkpoints.

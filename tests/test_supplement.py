@@ -19,7 +19,7 @@ def rows(name):
 def test_supplement_scores_and_inputs():
     cases = supplement.prepare()
     metrics = json.loads((RESULTS / 'supplement/metrics.json').read_text())
-    exports = json.loads((ROOT / 'provenance/supplement_weights.json').read_text())
+    exports = json.loads((ROOT / 'astrf/configs/manifests/supplement_weights.json').read_text())
     stages = rows('supplement/training.csv')
     runs = rows('supplement/per_seed.csv')
     assert len(stages) == 27 and len(metrics) == len(runs) == 30

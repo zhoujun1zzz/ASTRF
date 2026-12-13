@@ -61,7 +61,6 @@
       "batch_size": 32,
       "validation_batch_size": 64,
       "source_config_sha256": "aa86940e0636041c0e81e9b18239f9f0f292ede9d3e11ef6a70e59ca3bec7e51",
-      "source_run": "balanced30_spatial_seed789",
       "indices": [
         12807,
         14435,
@@ -20118,8 +20117,7 @@
       },
       "batch_size": 16,
       "validation_batch_size": 32,
-      "source_config_sha256": "a9cb00b8d8836b96cb8685919a60d16e6e529e95a6d4045fbfa76591597bc7ef",
-      "source_run": "balanced30_tl24_seed789"
+      "source_config_sha256": "a9cb00b8d8836b96cb8685919a60d16e6e529e95a6d4045fbfa76591597bc7ef"
     }
   },
   "test_split_used": false

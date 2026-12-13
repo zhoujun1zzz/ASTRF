@@ -15,8 +15,9 @@ original figure data. The files below preserve the original reporting scope.
   metric categories and available sample standard deviations. Ridge-Linear has
   one deterministic evaluation; a blank standard deviation is not a measured zero.
 
-Cross-seed error bars are sample standard deviations, not confidence intervals.
-Hiding an error bar in a figure does not remove the underlying statistic.
+Fig. 3 plots the five neural methods. The CSV also includes Ridge-Linear and
+the sample standard deviations across seeds. See [D/P training](../docs/TRAINING.md)
+for the four training percentages.
 
 ## Supplementary TEST runs
 

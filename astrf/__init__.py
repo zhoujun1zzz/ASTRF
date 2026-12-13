@@ -1,3 +1,3 @@
-"""Paper-facing ASTRF interface. The historical core retains checkpoint names."""
+"""Anchor-based spatio-temporal reconstruction of RIS cascaded channels."""
 
-__version__ = "0.1.0.dev0"
+__version__ = "1.2.0.dev0"

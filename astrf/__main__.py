@@ -21,7 +21,7 @@ def main() -> None:
         print(json.dumps(read_preset(args.variant), indent=2))
         return
     import torch
-    from prist_ris.models import canonical_batch
+    from .core.models import canonical_batch
     from .model import ASTRF
     torch.set_num_threads(args.threads)
     torch.manual_seed(123)

@@ -16,3 +16,6 @@ artifacts/
 .env
 .env.*
 outputs/
+weights/
+ASTRF_inference_weights.zip
+ASTRF_supp_weights_v1.zip

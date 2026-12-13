@@ -1,4 +1,4 @@
-"""Explicit manuscript presets; no inherited legacy model-key defaults."""
+"""Architecture presets for ASTRF-D, ASTRF-P and ASTRF-L."""
 from __future__ import annotations
 
 import json

@@ -5,8 +5,8 @@ import torch
 
 from astrf.checkpoints import load_inference_model
 from astrf.model import ASTRF
-from prist_ris.engine import evaluate
-from prist_ris.models import canonical_batch
+from astrf.core.engine import evaluate
+from astrf.core.models import canonical_batch
 
 
 def test_checkpoint_digest_and_strict_state(tmp_path):

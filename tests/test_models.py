@@ -4,8 +4,8 @@ import torch
 from astrf.model import ASTRF
 from astrf.presets import VARIANTS, read_preset
 from astrf.edsr import EDSRBaselineRIS, channel_layout, back_to_contract
-from prist_ris.models import canonical_batch
-from prist_ris.metrics import sample_linear_nmse
+from astrf.core.models import canonical_batch
+from astrf.core.metrics import sample_linear_nmse
 
 torch.set_num_threads(2)
 

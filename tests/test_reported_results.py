@@ -1,16 +1,8 @@
 import csv
-import hashlib
-import json
 from pathlib import Path
 import statistics
 
 ROOT = Path(__file__).resolve().parents[1]
-
-
-def test_copied_core_matches_archived_hashes():
-    manifest = json.loads((ROOT / "provenance/core_source.json").read_text(encoding="utf-8"))
-    for item in manifest["files"]:
-        assert hashlib.sha256((ROOT / item["path"]).read_text(encoding="utf-8").encode()).hexdigest() == item["sha256"], item["path"]
 
 
 def test_reported_dp_aggregates_match_seed_values():

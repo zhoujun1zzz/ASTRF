@@ -6,12 +6,12 @@ from astrf.presets import read_preset
 from astrf import baseline_core as base
 from astrf.baselines import RidgeLinear, read_config
 from astrf.training import read_recipe, training_config
-from prist_ris.data import make_loader, resolve_dataset_source, validate_dataset_source
-from prist_ris.engine import train, evaluate, require_checkpoint_contract
-from prist_ris.models import build_model
-from prist_ris.anchor_cache import write_spatial_anchor_cache, make_anchor_cache_loader
-from prist_ris.prior import RidgePrior
-from prist_ris.checkpoint import load_checkpoint
+from astrf.core.data import make_loader, resolve_dataset_source, validate_dataset_source
+from astrf.core.engine import train, evaluate, require_checkpoint_contract
+from astrf.core.models import build_model
+from astrf.core.anchor_cache import write_spatial_anchor_cache, make_anchor_cache_loader
+from astrf.core.prior import RidgePrior
+from astrf.core.checkpoint import load_checkpoint
 
 HERE=Path(__file__).resolve().parent
 ROOT=Path(os.environ.get('ASTRF_ROOT', HERE / 'outputs')).expanduser().resolve()
@@ -31,7 +31,7 @@ def prepare():
         priors[key]=(p,m)
     cases={}
     for s in seeds:
-        path=HERE / Path(f'experiments/subsets/data_efficiency_seed{s}.json')
+        path=HERE / Path(f'assets/subsets/data_efficiency_seed{s}.json')
         previous=[]
         for f in (*fractions,100):
             ids=base.get_indices(path,s,f/100)
@@ -47,7 +47,7 @@ def prepare():
     return cases
 
 def verify(splits,data=DATA):
-    hashes=json.loads((HERE / 'provenance/supplement_data.json').read_text())
+    hashes=json.loads((HERE / 'astrf/configs/manifests/supplement_data.json').read_text())
     for split in splits:
         source=resolve_dataset_source(data,'mobility',split)
         size,digest=hashes[source.path.name]
@@ -107,7 +107,7 @@ def edsr(s,case,device,workers):
     base.run_case(options,c,device)
 
 def load_bundle_model(directory, key, device):
-    manifest = json.loads((HERE / 'provenance/supplement_weights.json').read_text())
+    manifest = json.loads((HERE / 'astrf/configs/manifests/supplement_weights.json').read_text())
     entry = manifest[key]
     path = directory / (key + '.pth')
     if base.sha256(path) != entry['sha256']:
@@ -120,7 +120,8 @@ def load_bundle_model(directory, key, device):
 
 def test_case(method,f,s,case,device,workers,weights=None):
     ids,p,c=case
-    file=OUT/f'{method}_f{f:03d}_s{s}.json'
+    key=f'{method}_f{f:03d}_s{s}'
+    file=OUT/f'{key}.json'
     checkpoint=None
     if method=='edsr': checkpoint=RUN/'runs'/c.name/'best_checkpoint.pth'
     if method=='lite': checkpoint=RUN/f'lite_f{f:03d}_s{s}/temporal/checkpoints/best_checkpoint.pth'
