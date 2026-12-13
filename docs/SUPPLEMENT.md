@@ -54,14 +54,18 @@ includes previously reported points that this runner does not recompute.
 
 ## Evaluate exported weights
 
-The optional separate archive `ASTRF_supp_weights_v1.zip` contains nine EDSR
+Download [ASTRF_supp_weights_v1.zip](https://github.com/zhoujun1zzz/ASTRF/releases/download/v1.1.0/ASTRF_supp_weights_v1.zip)
+from [v1.1.0](https://github.com/zhoujun1zzz/ASTRF/releases/tag/v1.1.0).
+The archive contains nine EDSR
 and nine ASTRF-L inference state dictionaries. Each ASTRF-L file includes
 the frozen spatial weights and learned temporal weights. Extract the archive
 and pass the directory containing the 18 files. Use a fresh working directory
 with the TEST file to keep these results separate from retraining.
 
 ```bash
-python -u supplement.py test --weights-dir /path/to/supp_weights
+echo "d77f8f7291306c2bc3172e135ceff20d908ee03c290af2799378394b681482e2  ASTRF_supp_weights_v1.zip" | sha256sum -c -
+python -m zipfile -e ASTRF_supp_weights_v1.zip ../
+python -u supplement.py test --weights-dir ../supp_weights
 ```
 
 The runner verifies the [export hashes](../provenance/supplement_weights.json)

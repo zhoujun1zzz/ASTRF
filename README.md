@@ -3,8 +3,11 @@
 Anchor-based spatio-temporal reconstruction of RIS cascaded channels.
 
 Train and evaluate ASTRF-D, ASTRF-P and ASTRF-L on the mobility dataset.
-Start with the [full-data weights](https://github.com/zhoujun1zzz/ASTRF/releases/tag/v1.0.0)
-or [reproduce the training-fraction experiments](docs/SUPPLEMENT.md).
+
+| Inference weights | Training data | Instructions |
+|---|---|---|
+| [ASTRF-L and EDSR · v1.1.0 ZIP](https://github.com/zhoujun1zzz/ASTRF/releases/download/v1.1.0/ASTRF_supp_weights_v1.zip) | 10%, 25%, 50% | [Training-fraction experiments](docs/SUPPLEMENT.md) |
+| [ASTRF-D/P/L · v1.0.0](https://github.com/zhoujun1zzz/ASTRF/releases/tag/v1.0.0) | 100% | [Full-data evaluation](docs/WEIGHTS.md) |
 
 ## Training-fraction results
 
