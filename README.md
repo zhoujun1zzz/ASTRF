@@ -2,14 +2,28 @@
 
 Anchor-based spatio-temporal reconstruction of RIS cascaded channels.
 
-This independent repository is being assembled for the ASTRF manuscript. It
-contains the verified historical model core, explicit ASTRF-D/P/L architecture
-presets, a paper-facing model interface, and archived result tables. Formal
-server-run manifests, subset records, Ridge assets and baseline configurations
-are included. Formal checkpoint loading and a portable evaluation command are available.
-Portable full-data training and baseline entry points are included; complete
-dataset reproduction is still pending. Local baseline assets have the scope described below. **This is a development
-snapshot, not yet a complete reproduction release.** See [release status](docs/RELEASE_STATUS.md).
+Train and evaluate ASTRF-D, ASTRF-P and ASTRF-L on the mobility dataset.
+Start with the [full-data weights](https://github.com/zhoujun1zzz/ASTRF/releases/tag/v1.0.0)
+or [reproduce the training-fraction experiments](docs/SUPPLEMENT.md).
+
+## Training-fraction results
+
+Mean overall TEST NMSE in dB over three seeds and 9,000 samples per evaluation.
+Lower values indicate better reconstruction.
+
+| Method | 10% | 25% | 50% | 100% |
+|---|---:|---:|---:|---:|
+| Ridge-Linear | -8.708 | -8.722 | -8.717 | -8.726 |
+| EDSR | -17.285 | -17.811 | -18.020 | -18.360 |
+| LPAN | -17.717 | -18.340 | -18.983 | -19.695 |
+| ASTRF-L | -17.541 | -18.217 | -18.659 | -19.347 |
+| ASTRF-D | -17.505 | -18.139 | -19.175 | -19.951 |
+| ASTRF-P | -18.136 | -18.725 | -19.471 | -19.922 |
+
+The [complete table](results/training_fraction_all.csv) includes sample standard
+deviations and identifies the source of each point. The supplement adds EDSR and
+ASTRF-L at 10%, 25% and 50%, plus Ridge-Linear at all four fractions.
+See [per-seed scores](results/supplement/per_seed.csv) and [training records](results/supplement/training.csv).
 
 ## Models
 
@@ -40,6 +54,8 @@ The smoke command uses random inputs and untrained weights. It does not fit a
 Ridge model, access a dataset, or measure the paper's NMSE.
 
 ## Data and results
+
+- [Supplementary training, evaluation and weight formats](docs/SUPPLEMENT.md)
 
 - [Dataset: DOI 10.21227/pz7h-q132](https://doi.org/10.21227/pz7h-q132)
 - [Data layout and evaluation semantics](docs/DATA.md)

@@ -2,9 +2,9 @@
 
 | Method | Included | Still missing for paper-result reproduction |
 |---|---|---|
-| EDSR | Task-adapted model, exact loss/optimizer loop, 100% recipes for three seeds, train/evaluate entry point | Original trained baseline weights and fresh TEST comparison |
+| EDSR | Task-adapted model, exact loss/optimizer loop, 100% recipes for three seeds, train/evaluate entry point | 100% checkpoint unavailable here. See [reduced-data runs](SUPPLEMENT.md) for 10/25/50% |
 | LPAN | Archived project adaptation, pinned model/objective, retained MIT notice, local 10/25/50% recipes for three seeds | Local archived weights are not bundled; original-author full-data recipe is outside this release's scope |
-| Ridge-Linear | TRAIN-fitted priors, linear time interpolation and extrapolation, evaluation entry point | Fresh TEST comparison |
+| Ridge-Linear | TRAIN-fitted priors, linear time interpolation and extrapolation, evaluation entry point | [All four TEST fractions evaluated](SUPPLEMENT.md) |
 
 The baseline computation/training functions in `astrf/baseline_core.py` are
 extracted unchanged from the collected runner. `provenance/baseline_source.json`
@@ -41,6 +41,4 @@ python -m astrf.baselines evaluate --method ridge-linear --prior assets/ridge/45
 
 Ridge-Linear extrapolates the q0/q3 trend at q4/q5; it does not clamp to q3.
 Evaluation uses the complete TEST split, sample-wise linear NMSE aggregation,
-and separate anchor/interpolation/extrapolation diagnostics. LPAN decoding and
-loss have passed a synthetic forward/backward check. No baseline training or
-complete-dataset baseline evaluation was launched during repository assembly.
+and separate anchor/interpolation/extrapolation diagnostics. LPAN decoding and loss passed a synthetic forward/backward check. The supplementary queue completed nine EDSR training runs and twelve Ridge-Linear evaluations.

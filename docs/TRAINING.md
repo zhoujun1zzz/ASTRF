@@ -4,7 +4,7 @@ Run these commands from the repository root after `pip install -e ".[dev]"`.
 Supply your dataset root (see DATA.md). No datasets are downloaded automatically.
 The supported ASTRF training recipes cover full-data D/P/L and seeds 123/456/789.
 They preserve each archived config, batch sizes and spatial training index order.
-They do not start supplementary fraction experiments.
+For the 10/25/50% ASTRF-L and EDSR runs, use the [supplementary runner](SUPPLEMENT.md).
 
 ## ASTRF stages
 

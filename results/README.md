@@ -1,7 +1,9 @@
 # Reported results
 
-These are archived reported values, not results from rerunning training in this
-repository. Raw server evidence and final checkpoint identities are being imported.
+Use [training_fraction_all.csv](training_fraction_all.csv) for the six-method comparison.
+Each row identifies its source relative to this directory. EDSR and ASTRF-L at
+100% retain the precision of the manuscript tables. D/P and LPAN retain the
+original figure data. The files below preserve the original reporting scope.
 
 - `training_fraction_reported.csv`: D/P/LPAN overall TEST NMSE at four training
   fractions, copied from the archived figure data with paper-facing names.
@@ -15,4 +17,13 @@ repository. Raw server evidence and final checkpoint identities are being import
 
 Cross-seed error bars are sample standard deviations, not confidence intervals.
 Hiding an error bar in a figure does not remove the underlying statistic.
-No new reduced-data EDSR, ASTRF-L, or Ridge-Linear results are claimed here.
+
+## Supplementary TEST runs
+
+- [Per-seed scores](supplement/per_seed.csv) cover overall, anchors, interpolation and extrapolation in dB.
+- [Detailed metrics](supplement/metrics.json) retain linear ratios, per-query results, sample counts, original checkpoint or prior hashes and TRAIN index hashes.
+- [Training stages](supplement/training.csv) list best VALIDATION epochs for 9 EDSR runs and 18 ASTRF-L stages.
+
+The 100% Ridge-Linear row in the combined table uses three permutations of the
+same complete training set. Its sample SD is effectively zero. The historical
+Table I file preserves the original single fit. See [the experiment protocol](../docs/SUPPLEMENT.md).

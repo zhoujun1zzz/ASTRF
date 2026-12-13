@@ -20,6 +20,6 @@ Inspected formal ASTRF configs use 100 spatial epochs with cosine scheduling, 30
 
 Pinned commit: b233e652a4cd1532a7e188b18521c688147c4809. Model and objective hashes match the actual baseline run configuration. Seven package files support model/objective and package imports; this is not the full upstream training workflow. The MIT notice is preserved in third_party/LPAN_LICENSE.
 
-## Remaining work
+## Full-data verification
 
-The 12 full-data source checkpoints are now verified and bound to nine compact models. A portable evaluation entry point is implemented. Portable training and baseline launchers are now implemented. Follow-up work: local archived baseline assets and complete-dataset verification. Original-author LPAN full-data settings are outside the release scope; the retained LPAN source/configs describe the local project adaptation. Current validation uses synthetic inputs with trained weights; no new NMSE results or training claims are made.
+The 12 full-data source checkpoints are now verified and bound to nine compact models. A portable evaluation entry point is implemented. Portable training and baseline launchers are now implemented. Follow-up work: local archived baseline assets and complete-dataset verification. Original-author LPAN full-data settings are outside the release scope; the retained LPAN source/configs describe the local project adaptation. The original full-data checks used synthetic inputs with trained weights. The subsequent [supplement](SUPPLEMENT.md) includes 30 evaluations on the entire TEST split.

@@ -4,8 +4,8 @@ The separate `ASTRF_inference_weights` bundle contains nine compact checkpoints:
 ASTRF-D/P/L, each with seeds 123, 456 and 789 at 100% training data. Its
 `manifest.json` records their SHA256 values, original checkpoint hashes and
 required Ridge hash. The same manifest is in `provenance/inference_weights.json`.
-Weights are not embedded in the source Git repository. No hosted download URL
-has been published yet.
+Weights are not embedded in the source Git repository. Download the [full-data bundle from v1.0.0](https://github.com/zhoujun1zzz/ASTRF/releases/tag/v1.0.0).
+Reduced-data evaluation uses a [separate bundle and command](SUPPLEMENT.md).
 
 Each exported file contains only the inference state, variant, seed and source
 hashes. Optimizer state, RNG state, training history and server paths are excluded.

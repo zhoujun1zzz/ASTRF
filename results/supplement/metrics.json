@@ -1,0 +1,2492 @@
+{
+  "edsr_f010_s123": {
+    "method": "edsr",
+    "fraction": 0.1,
+    "seed": 123,
+    "sha256": "87d57cf90482bc6102a3438e7df0bdf0493e7c9021d07e18e49eaef2124f31b4",
+    "indices_sha256": "7a586d45e7289d12adacc6ac38fe14fc4b7aea1e60c0596d0b7925f23991ea0a",
+    "split": "test",
+    "nmse_db": -17.346516040557475,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.01288632826362219,
+          "nmse_db": -18.89870809722258
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.012210775404858093,
+          "nmse_db": -19.13256756746464
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.01189836185810984,
+          "nmse_db": -19.245128272592122
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.012067216551927332,
+          "nmse_db": -19.183928935765675
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.019182459437417695,
+          "nmse_db": -17.17095711470735
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.042289815241458,
+          "nmse_db": -13.737642122234131
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.01842249282049791,
+        "nmse_db": -17.346516040557475
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.012476772409630939,
+        "nmse_db": -19.038977468632197
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.012476772409630939,
+        "nmse_db": -19.038977468632197
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.0213953530089671,
+        "nmse_db": -16.696805435534202
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.012054568615483327,
+        "nmse_db": -19.188483266608404
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.030736137335072272,
+        "nmse_db": -15.123507119653718
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.04741371779019634,
+        "nmse_db": -13.240959895774132
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.08938322491757572,
+        "nmse_db": -10.487439801898521
+      }
+    }
+  },
+  "edsr_f010_s456": {
+    "method": "edsr",
+    "fraction": 0.1,
+    "seed": 456,
+    "sha256": "abb51091b6e454c0d44f3dfee42b6eaa1026b80c53dbacd63cae593f4188b4a7",
+    "indices_sha256": "9699e9fe58d62b6654999e0ad443f4cd4d104394d87150599b9bebaf6d16ae06",
+    "split": "test",
+    "nmse_db": -17.20128805532379,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.012967214692927276,
+          "nmse_db": -18.87153298657334
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.012463061079376428,
+          "nmse_db": -19.043752765685934
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.012118452060372672,
+          "nmse_db": -19.16552850843991
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.012233949019120902,
+          "nmse_db": -19.124333336110304
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.019810176473757667,
+          "nmse_db": -17.03111655645815
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.044700886555766275,
+          "nmse_db": -13.496838633902327
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.019048956693615764,
+        "nmse_db": -17.20128805532379
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.012600581860907066,
+        "nmse_db": -18.996093998708016
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.012600581860907066,
+        "nmse_db": -18.996093998708016
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.022273144092902333,
+        "nmse_db": -16.52218473319858
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.012290756552725927,
+        "nmse_db": -19.10421383463299
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.03225553154029573,
+        "nmse_db": -14.913957969534602
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.04869839838273927,
+        "nmse_db": -13.124853218444317
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.09184178726933896,
+        "nmse_db": -10.369596733600936
+      }
+    }
+  },
+  "edsr_f010_s789": {
+    "method": "edsr",
+    "fraction": 0.1,
+    "seed": 789,
+    "sha256": "d952727134efe37133f04f184f42a975f0b428281605e1acb584d1d3ea0370da",
+    "indices_sha256": "1d8113b8300357417e340a0469ede48a2018abf2bc07f5dd8bf492fb82940d15",
+    "split": "test",
+    "nmse_db": -17.307303325381827,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.012956213367378545,
+          "nmse_db": -18.875219084920474
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.012284461877179435,
+          "nmse_db": -19.106438631065863
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.011877935982399827,
+          "nmse_db": -19.252590197363354
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.012019796299114305,
+          "nmse_db": -19.201028923100043
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.01933912915921408,
+          "nmse_db": -17.13563086088747
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.043059966178998973,
+          "nmse_db": -13.65926315624466
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.01858958384062215,
+        "nmse_db": -17.307303325381827
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.01248800484642076,
+        "nmse_db": -19.035069414019663
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.01248800484642076,
+        "nmse_db": -19.035069414019663
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.021640373346408726,
+        "nmse_db": -16.647352509182188
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.012081198926924521,
+        "nmse_db": -19.17889964596476
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.03119954766750905,
+        "nmse_db": -15.058517023574815
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.046482354283255214,
+        "nmse_db": -13.327118834935202
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.08718025107650706,
+        "nmse_db": -10.59581884561458
+      }
+    }
+  },
+  "edsr_f025_s123": {
+    "method": "edsr",
+    "fraction": 0.25,
+    "seed": 123,
+    "sha256": "b304773e644a84259bf3c34d71ce050537274385fa24788da53a863f47f25cf1",
+    "indices_sha256": "9fd695c52a324fba2028e92aed4d4205a84d9f2b729b408c889f314b180d806c",
+    "split": "test",
+    "nmse_db": -17.874951220663526,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.010888250064531651,
+          "nmse_db": -19.63041913484451
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.010412097864616145,
+          "nmse_db": -19.824617585552122
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.010155847756547801,
+          "nmse_db": -19.932838181357294
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.010183777853704265,
+          "nmse_db": -19.92091082838559
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.016897832413152274,
+          "nmse_db": -17.721690013852673
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.03933366775552794,
+          "nmse_db": -14.052355549449864
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.016311912304320785,
+        "nmse_db": -17.874951220663526
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.01053601397789963,
+        "nmse_db": -19.773236618768866
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.01053601397789963,
+        "nmse_db": -19.773236618768866
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.019199861456200274,
+        "nmse_db": -17.167019050998256
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.010283972784262409,
+        "nmse_db": -19.87839081354371
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.028115750041078878,
+        "nmse_db": -15.51050326369166
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.04256491753065752,
+        "nmse_db": -13.709482037144635
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.07797825061892055,
+        "nmse_db": -11.080265120958613
+      }
+    }
+  },
+  "edsr_f025_s456": {
+    "method": "edsr",
+    "fraction": 0.25,
+    "seed": 456,
+    "sha256": "e46e0f05cac90f4d656572a8d7abfe1227638371f77d119d29e30e798effa75c",
+    "indices_sha256": "6eacc971f67939deca1c0b6f28c514d822fbcfd3125e6f986474ae6813c397fe",
+    "split": "test",
+    "nmse_db": -17.744914450412097,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.011141278237026805,
+          "nmse_db": -19.530649797690202
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.010821116741119316,
+          "nmse_db": -19.65727917650964
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.010513024180409654,
+          "nmse_db": -19.78272336689009
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.010470630810654257,
+          "nmse_db": -19.800271531507928
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.017379546621025335,
+          "nmse_db": -17.59961557148293
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04052066536523247,
+          "nmse_db": -13.923234319673236
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.016807710340854504,
+        "nmse_db": -17.744914450412097
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.0108059545210692,
+        "nmse_db": -19.66336864604546
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.0108059545210692,
+        "nmse_db": -19.66336864604546
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.019808588246375117,
+        "nmse_db": -17.03146475428486
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.010667070440702245,
+        "nmse_db": -19.71954837007565
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02895010595437553,
+        "nmse_db": -15.38349842461021
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.0437873285703568,
+        "nmse_db": -13.58651549956154
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.07970826566591858,
+        "nmse_db": -10.984966403734557
+      }
+    }
+  },
+  "edsr_f025_s789": {
+    "method": "edsr",
+    "fraction": 0.25,
+    "seed": 789,
+    "sha256": "5bb20013a1c78343ac7022b690352eca7773c63639257b48764193b3a1b8ecf4",
+    "indices_sha256": "97d16f949acb792791ba4467709361248da55c7d3c89dab9f116ebe83d29adf6",
+    "split": "test",
+    "nmse_db": -17.81355121427454,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.010929235821072426,
+          "nmse_db": -19.614102031274925
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.010552160780340072,
+          "nmse_db": -19.76658600187001
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.010275091678382725,
+          "nmse_db": -19.882142944895474
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.010238126001036208,
+          "nmse_db": -19.89779529872899
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.0171016398930353,
+          "nmse_db": -17.669622426868848
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.040168741446104834,
+          "nmse_db": -13.961117752281105
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.016544165982295654,
+        "nmse_db": -17.81355121427454
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.010583680896269572,
+        "nmse_db": -19.75363262837795
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.010583680896269572,
+        "nmse_db": -19.75363262837795
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.019524408490228882,
+        "nmse_db": -17.094221145989795
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.01041362623145364,
+        "nmse_db": -19.823980141896403
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02863519066833477,
+        "nmse_db": -15.430999207772985
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.04318765365283212,
+        "nmse_db": -13.646403901481019
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.07967467801919621,
+        "nmse_db": -10.98679682918791
+      }
+    }
+  },
+  "edsr_f050_s123": {
+    "method": "edsr",
+    "fraction": 0.5,
+    "seed": 123,
+    "sha256": "64d5044cb431a452e094c6ee7a3102e56f25ccc8d17879e8a6abfabf6a7feb89",
+    "indices_sha256": "8725ead4ce1b6fa63d7b8eb8a74f027da571f41e19ea7005c1a47d3387149525",
+    "split": "test",
+    "nmse_db": -18.076820462275883,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009927397782164109,
+          "nmse_db": -20.03164575971017
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.00954625915895061,
+          "nmse_db": -20.20166779714755
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009378280892211478,
+          "nmse_db": -20.278767636945723
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009514524990033048,
+          "nmse_db": -20.21612888864822
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.016330434635708418,
+          "nmse_db": -17.87002256330212
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.03872941407725577,
+          "nmse_db": -14.119590732421504
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.015571051954382307,
+        "nmse_db": -18.076820462275883
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.0097209613839837,
+        "nmse_db": -20.122907820786338
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.0097209613839837,
+        "nmse_db": -20.122907820786338
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.01849609721401551,
+        "nmse_db": -17.329199006363194
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.009462270010721922,
+        "nmse_db": -20.240046632951184
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.027529924333832848,
+        "nmse_db": -15.601949822660966
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.04066940867365338,
+        "nmse_db": -13.907321421180658
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.07422297753636829,
+        "nmse_db": -11.294616274370275
+      }
+    }
+  },
+  "edsr_f050_s456": {
+    "method": "edsr",
+    "fraction": 0.5,
+    "seed": 456,
+    "sha256": "ae9d29f4620306133dbf03a08f6fe3c13966396906eb363e36ca7d946c6cdb9d",
+    "indices_sha256": "e1297439a04c8eb112e42014ca61d25ceefd8089c9fd78a770e1030a5d91c062",
+    "split": "test",
+    "nmse_db": -17.94818283078016,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.011721467440158853,
+          "nmse_db": -19.310180144895
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.010317905186791904,
+          "nmse_db": -19.864084672595972
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009805494734487082,
+          "nmse_db": -20.085304891928025
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009817741430480965,
+          "nmse_db": -20.079884100843923
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.016284487001546142,
+          "nmse_db": -17.882259181495797
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.03828788566377221,
+          "nmse_db": -14.169386156295866
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.01603916358866263,
+        "nmse_db": -17.94818283078016
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.010769604451346419,
+        "nmse_db": -19.678002472825394
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.010769604451346419,
+        "nmse_db": -19.678002472825394
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.01867394321990044,
+        "nmse_db": -17.287639660454655
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.010061699967934854,
+        "nmse_db": -19.97328637140764
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.027286186269186954,
+        "nmse_db": -15.640571604821613
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.04311265189210988,
+        "nmse_db": -13.653952625395668
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.07714184031801091,
+        "nmse_db": -11.127100046918649
+      }
+    }
+  },
+  "edsr_f050_s789": {
+    "method": "edsr",
+    "fraction": 0.5,
+    "seed": 789,
+    "sha256": "c60d9658958d2280bec5bb1051bfb750929abd39eec657eafdd0de1bddaf9735",
+    "indices_sha256": "758258c8c877be9c65ba50d18e99c2fec034547600e678ab27c4264f16902fc5",
+    "split": "test",
+    "nmse_db": -18.03576812984115,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.010350899488755708,
+          "nmse_db": -19.850219085617212
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009960839422814186,
+          "nmse_db": -20.017040610406852
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009660169144154579,
+          "nmse_db": -20.150152692646444
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009674716687062756,
+          "nmse_db": -20.143617439366317
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.01627034307784763,
+          "nmse_db": -17.886032893959502
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.03839665702311322,
+          "nmse_db": -14.157065855182703
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.015718937494921394,
+        "nmse_db": -18.03576812984115
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.010012808092442963,
+        "nmse_db": -19.994441075329913
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.010012808092442963,
+        "nmse_db": -19.994441075329913
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.018572002183762377,
+        "nmse_db": -17.311412739399636
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.009810504266701173,
+        "nmse_db": -20.083086690097307
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.027333499978930274,
+        "nmse_db": -15.633047545417057
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.04037876955183067,
+        "nmse_db": -13.938469192951054
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.07441813431524982,
+        "nmse_db": -11.283212220697735
+      }
+    }
+  },
+  "lite_f010_s123": {
+    "method": "lite",
+    "fraction": 0.1,
+    "seed": 123,
+    "sha256": "90eafc16b76adb82b06fd8165b2a9a5e35379e2ef01b3b017e0dba935df1b63d",
+    "indices_sha256": "7a586d45e7289d12adacc6ac38fe14fc4b7aea1e60c0596d0b7925f23991ea0a",
+    "split": "test",
+    "nmse_db": -17.564701445832327,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.011824087266590342,
+          "nmse_db": -19.27232373666876
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.011635958418237148,
+          "nmse_db": -19.34197839398373
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.011591422448956614,
+          "nmse_db": -19.358632660358364
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.011899203824526113,
+          "nmse_db": -19.244820962698697
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.018670131530289333,
+          "nmse_db": -17.28852622453833
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.03949816850140794,
+          "nmse_db": -14.03423041795644
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.017519828694963102,
+        "nmse_db": -17.564701445832327
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.01186164553080582,
+        "nmse_db": -19.258550584105258
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.01186164553080582,
+        "nmse_db": -19.258550584105258
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02034892025983168,
+        "nmse_db": -16.914586300573195
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.011613690417479828,
+        "nmse_db": -19.35029755000833
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.029084149986971168,
+        "nmse_db": -15.363436243656095
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.046652484401646585,
+        "nmse_db": -13.311252236603268
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.09063389469600386,
+        "nmse_db": -10.427093572172472
+      }
+    }
+  },
+  "lite_f010_s456": {
+    "method": "lite",
+    "fraction": 0.1,
+    "seed": 456,
+    "sha256": "a64e976bad74e044c2c80171570331deab345f8328e42ad817143a27aeab5e81",
+    "indices_sha256": "9699e9fe58d62b6654999e0ad443f4cd4d104394d87150599b9bebaf6d16ae06",
+    "split": "test",
+    "nmse_db": -17.498281176415933,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.012141075420270984,
+          "nmse_db": -19.157428430462723
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.012325917909633265,
+          "nmse_db": -19.091807289882745
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.011938273224669197,
+          "nmse_db": -19.230584858725326
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.012053192207059409,
+          "nmse_db": -19.188979178765827
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.019038503894957506,
+          "nmse_db": -17.203671828261943
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.03924203798526691,
+          "nmse_db": -14.062484461755671
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.017789833456510678,
+        "nmse_db": -17.498281176415933
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.012097133797748636,
+        "nmse_db": -19.17317515904539
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.012097133797748636,
+        "nmse_db": -19.17317515904539
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02063618326668317,
+        "nmse_db": -16.853706238809256
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.012132095550122258,
+        "nmse_db": -19.16064177925549
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.029140270894910725,
+        "nmse_db": -15.35506415242142
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.04480279316282314,
+        "nmse_db": -13.486949097208893
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.08968539966539377,
+        "nmse_db": -10.472782521716752
+      }
+    }
+  },
+  "lite_f010_s789": {
+    "method": "lite",
+    "fraction": 0.1,
+    "seed": 789,
+    "sha256": "c13aa942654f63c82a34c754d3dc73e6619e8354b1ceab2fe030fe7ef70f86a3",
+    "indices_sha256": "1d8113b8300357417e340a0469ede48a2018abf2bc07f5dd8bf492fb82940d15",
+    "split": "test",
+    "nmse_db": -17.560986304648427,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.011794404118981522,
+          "nmse_db": -19.28323995802156
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.011579888118961308,
+          "nmse_db": -19.362956365975688
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.011442465405510222,
+          "nmse_db": -19.414803919195595
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.011789406458924834,
+          "nmse_db": -19.285080590357346
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.01887547288974747,
+          "nmse_db": -17.241021591247222
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.039727296845288945,
+          "nmse_db": -14.00910984532197
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.017534822319698933,
+        "nmse_db": -17.560986304648427
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.011791905311673569,
+        "nmse_db": -19.28416016830917
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.011791905311673569,
+        "nmse_db": -19.28416016830917
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.020406280856527802,
+        "nmse_db": -16.902361403435947
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.011511176745329673,
+        "nmse_db": -19.388802777706594
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.029301384853095643,
+        "nmse_db": -15.33111853371322
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.04559666688171112,
+        "nmse_db": -13.410669031203735
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.08600127127538952,
+        "nmse_db": -10.654951289447347
+      }
+    }
+  },
+  "lite_f025_s123": {
+    "method": "lite",
+    "fraction": 0.25,
+    "seed": 123,
+    "sha256": "94840c868ae94d9075103c0b599c018fd9f094ccc8c31bd9960850322b2ddad2",
+    "indices_sha256": "9fd695c52a324fba2028e92aed4d4205a84d9f2b729b408c889f314b180d806c",
+    "split": "test",
+    "nmse_db": -18.203578821489913,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009242018512314341,
+          "nmse_db": -20.342331658986907
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009060328100613938,
+          "nmse_db": -20.428560749825596
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009021175065485295,
+          "nmse_db": -20.44736889152272
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009314692438515421,
+          "nmse_db": -20.308314804844088
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.016547852039246615,
+          "nmse_db": -17.81258370954312
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.03755280397224447,
+          "nmse_db": -14.253576297860732
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.015123145058440665,
+        "nmse_db": -18.203578821489913
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.009278355488320813,
+        "nmse_db": -20.325289920610068
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.009278355488320813,
+        "nmse_db": -20.325289920610068
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.018045539826775592,
+        "nmse_db": -17.436301216242505
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.009040751574451052,
+        "nmse_db": -20.437954643178728
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.027050328027159492,
+        "nmse_db": -15.678274640316632
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.038494193320550645,
+        "nmse_db": -14.146047769599498
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.0758101926325924,
+        "nmse_db": -11.202723998230844
+      }
+    }
+  },
+  "lite_f025_s456": {
+    "method": "lite",
+    "fraction": 0.25,
+    "seed": 456,
+    "sha256": "58bc9a5436867743e53ef88c3332978a18fde3e9c68e8a6d5b53534d5386d2a3",
+    "indices_sha256": "6eacc971f67939deca1c0b6f28c514d822fbcfd3125e6f986474ae6813c397fe",
+    "split": "test",
+    "nmse_db": -18.18160598030094,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009406447534675762,
+          "nmse_db": -20.265743624795363
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009408149385294462,
+          "nmse_db": -20.264957953608373
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009207751342399408,
+          "nmse_db": -20.358464174497204
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009326079231680422,
+          "nmse_db": -20.30300899225143
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.01604910515273352,
+          "nmse_db": -17.945491774687095
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.03780158809312464,
+          "nmse_db": -14.224899545121666
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.015199853494543478,
+        "nmse_db": -18.18160598030094
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.009366263390208284,
+        "nmse_db": -20.2843363351682
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.009366263390208284,
+        "nmse_db": -20.2843363351682
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.018116648521235523,
+        "nmse_db": -17.419221412815936
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.009307950333679198,
+        "nmse_db": -20.311459427323864
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.026925346629409534,
+        "nmse_db": -15.69838697007852
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.04552071928147537,
+        "nmse_db": -13.417908841897056
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.08562949498070196,
+        "nmse_db": -10.673766173205179
+      }
+    }
+  },
+  "lite_f025_s789": {
+    "method": "lite",
+    "fraction": 0.25,
+    "seed": 789,
+    "sha256": "51372b25aee46a99305c8f1b4637f36e10adfb284bb1c9a9ab5a681bc2122f85",
+    "indices_sha256": "97d16f949acb792791ba4467709361248da55c7d3c89dab9f116ebe83d29adf6",
+    "split": "test",
+    "nmse_db": -18.264614718621853,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009483001983155393,
+          "nmse_db": -20.2305415861788
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009250793115339346,
+          "nmse_db": -20.338210314934567
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009178516272875843,
+          "nmse_db": -20.372275177728465
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.009435606184952323,
+          "nmse_db": -20.252301936100146
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.01589100820026619,
+          "nmse_db": -17.988485482349017
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.03623361651115637,
+          "nmse_db": -14.408883164635785
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.014912090411746046,
+        "nmse_db": -18.264614718621853
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.009459304087142097,
+        "nmse_db": -20.241408130941103
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.009459304087142097,
+        "nmse_db": -20.241408130941103
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.017638483546997628,
+        "nmse_db": -17.535387556827086
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.00921465465976184,
+        "nmse_db": -20.35520936317961
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02606231234226531,
+        "nmse_db": -15.839870547425825
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.042223667098933625,
+        "nmse_db": -13.744440511877354
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.08271499329525978,
+        "nmse_db": -10.824157611220762
+      }
+    }
+  },
+  "lite_f050_s123": {
+    "method": "lite",
+    "fraction": 0.5,
+    "seed": 123,
+    "sha256": "85d34fb376682725ff422e94f055728593cb08e68296cc8b8a99d42eb86450ba",
+    "indices_sha256": "8725ead4ce1b6fa63d7b8eb8a74f027da571f41e19ea7005c1a47d3387149525",
+    "split": "test",
+    "nmse_db": -18.616752432394904,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.007989795217620364,
+          "nmse_db": -20.97464351724456
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.008087086407390113,
+          "nmse_db": -20.922079165960433
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.008137514911249229,
+          "nmse_db": -20.895082026182436
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.008355373024222595,
+          "nmse_db": -20.780341563337075
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.015003901972150844,
+          "nmse_db": -18.23795781970864
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.03493051865191147,
+          "nmse_db": -14.567949658656191
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.013750698404852301,
+        "nmse_db": -18.616752432394904
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.008172584136534069,
+        "nmse_db": -20.87640599674558
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.008172584136534069,
+        "nmse_db": -20.87640599674558
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.016539755514421915,
+        "nmse_db": -17.814709143434612
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.00811230064437647,
+        "nmse_db": -20.90855962624369
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.024967210242731703,
+        "nmse_db": -16.02629981632385
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.03580621271642546,
+        "nmse_db": -14.460416126195186
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.07217711578485453,
+        "nmse_db": -11.416004764431651
+      }
+    }
+  },
+  "lite_f050_s456": {
+    "method": "lite",
+    "fraction": 0.5,
+    "seed": 456,
+    "sha256": "2159e6818b567adfa7525d3cdab5255d8b2c1eeb250709cf59ab1bd98ba973d6",
+    "indices_sha256": "e1297439a04c8eb112e42014ca61d25ceefd8089c9fd78a770e1030a5d91c062",
+    "split": "test",
+    "nmse_db": -18.650053907126466,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.007954493631873952,
+          "nmse_db": -20.99387461508591
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.00849755978148379,
+          "nmse_db": -20.70705771413664
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.00827218714170158,
+          "nmse_db": -20.823796490943074
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.008281499178420441,
+          "nmse_db": -20.81891036889067
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.014405859153588406,
+          "nmse_db": -18.41460835645569
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.03446237275666661,
+          "nmse_db": -14.62654824402443
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.013645661987040916,
+        "nmse_db": -18.650053907126466
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.008117996398443615,
+        "nmse_db": -20.90551145693827
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.008117996398443615,
+        "nmse_db": -20.90551145693827
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.01640949471081452,
+        "nmse_db": -17.849047917490765
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.008384873456502746,
+        "nmse_db": -20.765034873282925
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.024434115922557086,
+        "nmse_db": -16.120033700346635
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.03986344136571925,
+        "nmse_db": -13.99425211866637
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.08062062096212887,
+        "nmse_db": -10.935538611149019
+      }
+    }
+  },
+  "lite_f050_s789": {
+    "method": "lite",
+    "fraction": 0.5,
+    "seed": 789,
+    "sha256": "a84a7537798327e5c259a8933562dd7e398ce9fae0d31a01e06df85c6eca00f7",
+    "indices_sha256": "758258c8c877be9c65ba50d18e99c2fec034547600e678ab27c4264f16902fc5",
+    "split": "test",
+    "nmse_db": -18.709680172088706,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.008017954827506198,
+          "nmse_db": -20.959363948577664
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.008093799335241783,
+          "nmse_db": -20.91847567016048
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.008124752660042658,
+          "nmse_db": -20.90189851273847
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.008377900256076827,
+          "nmse_db": -20.76864814480087
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.014622016916633583,
+          "nmse_db": -18.34992717983515
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.03352114403181865,
+          "nmse_db": -14.746811678989358
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.013459594710316096,
+        "nmse_db": -18.709680172088706
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.008197927544139222,
+        "nmse_db": -20.862959244337127
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.008197927544139222,
+        "nmse_db": -20.862959244337127
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.01609042827016674,
+        "nmse_db": -17.93432396367416
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.008109276002143614,
+        "nmse_db": -20.91017917960192
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.024071580421295948,
+        "nmse_db": -16.18495395154316
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.03537608473939407,
+        "nmse_db": -14.512902344609977
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.07104773678506414,
+        "nmse_db": -11.484497519013663
+      }
+    }
+  },
+  "ridge_f010_s123": {
+    "method": "ridge",
+    "fraction": 0.1,
+    "seed": 123,
+    "sha256": "1529aef3febca6efe59cf331475b59d3d391f4a283d8f5e0902f251825ccc4fd",
+    "indices_sha256": "7a586d45e7289d12adacc6ac38fe14fc4b7aea1e60c0596d0b7925f23991ea0a",
+    "split": "test",
+    "nmse_db": -8.7195174119634,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.02048431024586575,
+          "nmse_db": -16.885786551649613
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04237521718509702,
+          "nmse_db": -13.728880628998354
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04227609163095864,
+          "nmse_db": -13.739051694621967
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020526982923659187,
+          "nmse_db": -16.876748789731074
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.1241352965840035,
+          "nmse_db": -9.061047138105431
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.5559506074868971,
+          "nmse_db": -2.5496379087971306
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.13429141774732206,
+        "nmse_db": -8.7195174119634
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02050564657431096,
+        "nmse_db": -16.881265321932116
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02050564657431096,
+        "nmse_db": -16.881265321932116
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.19118430341366263,
+        "nmse_db": -7.185477669797154
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.04232565433361257,
+        "nmse_db": -13.733963191899507
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.3400429520805677,
+        "nmse_db": -4.684662221536015
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.7679562693602509,
+        "nmse_db": -1.1466350980737356
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 1.0000000749164157,
+        "nmse_db": 3.253578474009784e-07
+      }
+    }
+  },
+  "ridge_f010_s456": {
+    "method": "ridge",
+    "fraction": 0.1,
+    "seed": 456,
+    "sha256": "d07fa0cabb4ef13311f670bbb71aabe32620ba7eb238f072f5168971404dd635",
+    "indices_sha256": "9699e9fe58d62b6654999e0ad443f4cd4d104394d87150599b9bebaf6d16ae06",
+    "split": "test",
+    "nmse_db": -8.716607513220389,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020690011576594163,
+          "nmse_db": -16.842392663352534
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04342428781506088,
+          "nmse_db": -13.622672955181805
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04333074981217376,
+          "nmse_db": -13.63203795699712
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020644567399363344,
+          "nmse_db": -16.85194213202832
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.12316803634828992,
+          "nmse_db": -9.095019824202378
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.5550309088147349,
+          "nmse_db": -2.5568283101442852
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.13438142703556352,
+        "nmse_db": -8.716607513220389
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02066728948514598,
+        "nmse_db": -16.847164773559346
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02066728948514598,
+        "nmse_db": -16.847164773559346
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.1912384957952632,
+        "nmse_db": -7.184246809477291
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.04337751879449934,
+        "nmse_db": -13.627352933701328
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.3390994721700748,
+        "nmse_db": -4.696728862284083
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.7679214074644778,
+        "nmse_db": -1.1468322534747677
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 1.0000000746117699,
+        "nmse_db": 3.240347873228022e-07
+      }
+    }
+  },
+  "ridge_f010_s789": {
+    "method": "ridge",
+    "fraction": 0.1,
+    "seed": 789,
+    "sha256": "6379b2405362c44fdac0b4f25d2e53001651707ae5fb7706b2cb25e3b62ea99b",
+    "indices_sha256": "1d8113b8300357417e340a0469ede48a2018abf2bc07f5dd8bf492fb82940d15",
+    "split": "test",
+    "nmse_db": -8.688580814228384,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020794796304027034,
+          "nmse_db": -16.820453294212076
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.0431064407187514,
+          "nmse_db": -13.654578351841797
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04283008421349546,
+          "nmse_db": -13.682510716828045
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.0206726247055663,
+          "nmse_db": -16.846043795518387
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.12479083221778274,
+          "nmse_db": -9.038173190083715
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.5593139004607995,
+          "nmse_db": -2.5234438714698157
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.1352514465124243,
+        "nmse_db": -8.688580814228384
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02073371051575264,
+        "nmse_db": -16.833229693815742
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02073371051575264,
+        "nmse_db": -16.833229693815742
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.19251031469057003,
+        "nmse_db": -7.155459960610065
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.042968262462307595,
+        "nmse_db": -13.668522078308492
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.34205236636267766,
+        "nmse_db": -4.659074007234304
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.7711596368650595,
+        "nmse_db": -1.1285570984371487
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 1.00000007427401,
+        "nmse_db": 3.2256791517116483e-07
+      }
+    }
+  },
+  "ridge_f025_s123": {
+    "method": "ridge",
+    "fraction": 0.25,
+    "seed": 123,
+    "sha256": "f2d215bbc4fdaae91f1a78c0d1f31360d817c47bd662966cd11252cb72beff9e",
+    "indices_sha256": "9fd695c52a324fba2028e92aed4d4205a84d9f2b729b408c889f314b180d806c",
+    "split": "test",
+    "nmse_db": -8.740322064537352,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.02044611860620272,
+          "nmse_db": -16.893891242286546
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04263823674784766,
+          "nmse_db": -13.702007633274855
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04261045682463899,
+          "nmse_db": -13.704838097245313
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020389062075021988,
+          "nmse_db": -16.90602751907551
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.1228560437893288,
+          "nmse_db": -9.106034739434257
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.5529579223228825,
+          "nmse_db": -2.5730791534675816
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.1336496400837269,
+        "nmse_db": -8.740322064537352
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02041759031227169,
+        "nmse_db": -16.899955147386272
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02041759031227169,
+        "nmse_db": -16.899955147386272
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.19026566510399182,
+        "nmse_db": -7.206395764068069
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.04262434675063317,
+        "nmse_db": -13.703422638298104
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.3379069827463892,
+        "nmse_db": -4.712028335672417
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.7669441431628333,
+        "nmse_db": -1.1523626473355861
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 1.0000000743203692,
+        "nmse_db": 3.2276925033765566e-07
+      }
+    }
+  },
+  "ridge_f025_s456": {
+    "method": "ridge",
+    "fraction": 0.25,
+    "seed": 456,
+    "sha256": "12187fbdee01f5f6c35ac102277e3d827bf4cedeff59bb8f1c211576b03da3f5",
+    "indices_sha256": "6eacc971f67939deca1c0b6f28c514d822fbcfd3125e6f986474ae6813c397fe",
+    "split": "test",
+    "nmse_db": -8.708346292304388,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020557664174638276,
+          "nmse_db": -16.87026232755302
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.043289691218485436,
+          "nmse_db": -13.636155119596813
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04308574070959973,
+          "nmse_db": -13.656664364696741
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020466650370715392,
+          "nmse_db": -16.889532293722016
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.12357566859169553,
+          "nmse_db": -9.08067031161351
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.5568483417696423,
+          "nmse_db": -2.542630692802666
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.1346372928706308,
+        "nmse_db": -8.708346292304388
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02051215728920781,
+        "nmse_db": -16.879886619363784
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02051215728920781,
+        "nmse_db": -16.879886619363784
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.19169986076073514,
+        "nmse_db": -7.173782025672496
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.04318771590701201,
+        "nmse_db": -13.64639764121332
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.34021200478490854,
+        "nmse_db": -4.682503658561456
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.769908355931441,
+        "nmse_db": -1.1356096688200696
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 1.0000000753733846,
+        "nmse_db": 3.273424379996505e-07
+      }
+    }
+  },
+  "ridge_f025_s789": {
+    "method": "ridge",
+    "fraction": 0.25,
+    "seed": 789,
+    "sha256": "74fc66bafc5021fd4afcb9a77ce058a7dd2dda0504706853cd2b8f680dff9323",
+    "indices_sha256": "97d16f949acb792791ba4467709361248da55c7d3c89dab9f116ebe83d29adf6",
+    "split": "test",
+    "nmse_db": -8.717638241879296,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020603750619338824,
+          "nmse_db": -16.860537153096338
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04302581669809297,
+          "nmse_db": -13.662708773255883
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04301012031956472,
+          "nmse_db": -13.664293425179858
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020630900347087946,
+          "nmse_db": -16.85481818694814
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.12344433816863845,
+          "nmse_db": -9.08528824391476
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.5553822979844278,
+          "nmse_db": -2.5540796687996443
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.13434953753236267,
+        "nmse_db": -8.717638241879296
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02061732547272307,
+        "nmse_db": -16.85767673086118
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02061732547272307,
+        "nmse_db": -16.85767673086118
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.19121564329167207,
+        "nmse_db": -7.184765811114602
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.043017968522281284,
+        "nmse_db": -13.663501025583866
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.3394133179883162,
+        "nmse_db": -4.692711207238273
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.768526854733626,
+        "nmse_db": -1.1434095229064343
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 1.000000074048837,
+        "nmse_db": 3.2159000136745873e-07
+      }
+    }
+  },
+  "ridge_f050_s123": {
+    "method": "ridge",
+    "fraction": 0.5,
+    "seed": 123,
+    "sha256": "fdcb220bb48d89741f0aba00f29f573e100968380b14cae0d427cbd908c2ed3e",
+    "indices_sha256": "8725ead4ce1b6fa63d7b8eb8a74f027da571f41e19ea7005c1a47d3387149525",
+    "split": "test",
+    "nmse_db": -8.716731027960366,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020375236986360203,
+          "nmse_db": -16.908973312373124
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.0425882235635072,
+          "nmse_db": -13.70710474804306
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.042484719776289745,
+          "nmse_db": -13.71767241951634
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.02032594730847308,
+          "nmse_db": -16.919492045897226
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.12377732010992865,
+          "nmse_db": -9.073589244067314
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.5567141824000411,
+          "nmse_db": -2.5436771481732565
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.13437760523913636,
+        "nmse_db": -8.716731027960366
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.020350592150404634,
+        "nmse_db": -16.914229493915037
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.020350592150404634,
+        "nmse_db": -16.914229493915037
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.19139111176754037,
+        "nmse_db": -7.180782347929357
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.04253647169812272,
+        "nmse_db": -13.712385366614354
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.3402457511474689,
+        "nmse_db": -4.682072893861413
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.7690179989834627,
+        "nmse_db": -1.140634953510792
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 1.0000000739097594,
+        "nmse_db": 3.2098599490346714e-07
+      }
+    }
+  },
+  "ridge_f050_s456": {
+    "method": "ridge",
+    "fraction": 0.5,
+    "seed": 456,
+    "sha256": "a216c92aa7bf27d3acb37ad68d4f52edab2863d7f47588964fc0a62fda686980",
+    "indices_sha256": "e1297439a04c8eb112e42014ca61d25ceefd8089c9fd78a770e1030a5d91c062",
+    "split": "test",
+    "nmse_db": -8.706585359088471,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020461321087114306,
+          "nmse_db": -16.89066329454668
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.042793986221982376,
+          "nmse_db": -13.68617257484787
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04259194075034207,
+          "nmse_db": -13.706725703521458
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.02038147536698832,
+          "nmse_db": -16.907643816372328
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.12410329258348793,
+          "nmse_db": -9.062166960849057
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.5578193556235896,
+          "nmse_db": -2.5350642034125324
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.13469189530362685,
+        "nmse_db": -8.706585359088471
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02042139821429737,
+        "nmse_db": -16.899145259138873
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.02042139821429737,
+        "nmse_db": -16.899145259138873
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.19182714376929733,
+        "nmse_db": -7.17089939630689
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.042692963470860074,
+        "nmse_db": -13.696436982208251
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.34096132347567215,
+        "nmse_db": -4.672948818688871
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.7699445228013727,
+        "nmse_db": -1.1354056613819714
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 1.0000000743932194,
+        "nmse_db": 3.2308563458397687e-07
+      }
+    }
+  },
+  "ridge_f050_s789": {
+    "method": "ridge",
+    "fraction": 0.5,
+    "seed": 789,
+    "sha256": "5c71e9fac3436b5fe95525daab2a717f96e465be8f84ab899739c88f39bac57b",
+    "indices_sha256": "758258c8c877be9c65ba50d18e99c2fec034547600e678ab27c4264f16902fc5",
+    "split": "test",
+    "nmse_db": -8.728030584703037,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.02045016467095249,
+          "nmse_db": -16.893031905711595
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04281799373636022,
+          "nmse_db": -13.683736857020323
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04284136132730378,
+          "nmse_db": -13.68136737477373
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020427266721199783,
+          "nmse_db": -16.89789740431361
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.12303810953711056,
+          "nmse_db": -9.099603503637471
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.5545957043055031,
+          "nmse_db": -2.5602349863057157
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.1340284334582587,
+        "nmse_db": -8.728030584703037
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.020438715726499343,
+        "nmse_db": -16.89546396718221
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.020438715726499343,
+        "nmse_db": -16.89546396718221
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.1908232924039993,
+        "nmse_db": -7.193686152444841
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.04282967751969894,
+        "nmse_db": -13.682551955530576
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.3388169067452351,
+        "nmse_db": -4.7003492678594005
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.7679247602985965,
+        "nmse_db": -1.1468132917143121
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 1.0000000746183926,
+        "nmse_db": 3.2406354935167354e-07
+      }
+    }
+  },
+  "ridge_f100_s123": {
+    "method": "ridge",
+    "fraction": 1.0,
+    "seed": 123,
+    "sha256": "4519916c249dee3fe8abc2e8b06005234e0278c0c5952c793a6059f7ace8fb95",
+    "indices_sha256": "8dd455aa78882da93c04837407c5e6ca89fb09a82e674f482a13cbe9328c45f6",
+    "split": "test",
+    "nmse_db": -8.72550027416931,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020370272203012265,
+          "nmse_db": -16.910031675891176
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04268697530512387,
+          "nmse_db": -13.69704617152778
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04261926397994264,
+          "nmse_db": -13.703940546736606
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020303702321938344,
+          "nmse_db": -16.924247625113512
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.12328682254378995,
+          "nmse_db": -9.09083340292762
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.5553722301556004,
+          "nmse_db": -2.5541583973106485
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.1341065445981092,
+        "nmse_db": -8.72550027416931
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.020336987275914806,
+        "nmse_db": -16.917133830924723
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.020336987275914806,
+        "nmse_db": -16.917133830924723
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.19099132331088187,
+        "nmse_db": -7.189863621962461
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.0426531196243854,
+        "nmse_db": -13.700491992887434
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.33932952623565993,
+        "nmse_db": -4.693783492457989
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.7683992036845949,
+        "nmse_db": -1.144130938826572
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 1.00000007427401,
+        "nmse_db": 3.2256791517116483e-07
+      }
+    }
+  },
+  "ridge_f100_s456": {
+    "method": "ridge",
+    "fraction": 1.0,
+    "seed": 456,
+    "sha256": "0094376fe29c4a39f0bb5624530eef07b5ebe6031c1896815c828543b1af186c",
+    "indices_sha256": "f9313e9b754921315cd06769bb73063068508eb1279f8d0a2cd851b92260b504",
+    "split": "test",
+    "nmse_db": -8.7255002741425,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020370272203452056,
+          "nmse_db": -16.910031675797413
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04268697530512387,
+          "nmse_db": -13.69704617152778
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04261926397994264,
+          "nmse_db": -13.703940546736606
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020303702321938344,
+          "nmse_db": -16.924247625113512
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.12328682254378995,
+          "nmse_db": -9.09083340292762
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.5553722301556004,
+          "nmse_db": -2.5541583973106485
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.13410654459893703,
+        "nmse_db": -8.7255002741425
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.020336987275759586,
+        "nmse_db": -16.91713383095787
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.020336987275759586,
+        "nmse_db": -16.91713383095787
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.19099132331088187,
+        "nmse_db": -7.189863621962461
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.042653119625006286,
+        "nmse_db": -13.700491992824215
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.3393295262257258,
+        "nmse_db": -4.693783492585132
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.7683992036647267,
+        "nmse_db": -1.1441309389388656
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 1.0000000742342736,
+        "nmse_db": 3.223953420335472e-07
+      }
+    }
+  },
+  "ridge_f100_s789": {
+    "method": "ridge",
+    "fraction": 1.0,
+    "seed": 789,
+    "sha256": "94a9199f35e1c119d99c11305440ad41c399165c585d72174285e56b8a811a94",
+    "indices_sha256": "d86118c11bb4421b1f9a5d156904f6fec609ae1786518f7ce2b3f645709a8601",
+    "split": "test",
+    "nmse_db": -8.72550027416931,
+    "metrics": {
+      "per_query": {
+        "q0": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020370272203012265,
+          "nmse_db": -16.910031675891176
+        },
+        "q1": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04268697530512387,
+          "nmse_db": -13.69704617152778
+        },
+        "q2": {
+          "sample_count": 9000,
+          "nmse_linear": 0.04261926397994264,
+          "nmse_db": -13.703940546736606
+        },
+        "q3": {
+          "sample_count": 9000,
+          "nmse_linear": 0.020303702321938344,
+          "nmse_db": -16.924247625113512
+        },
+        "q4": {
+          "sample_count": 9000,
+          "nmse_linear": 0.12328682254378995,
+          "nmse_db": -9.09083340292762
+        },
+        "q5": {
+          "sample_count": 9000,
+          "nmse_linear": 0.5553722301556004,
+          "nmse_db": -2.5541583973106485
+        }
+      },
+      "overall": {
+        "sample_count": 9000,
+        "nmse_linear": 0.1341065445981092,
+        "nmse_db": -8.72550027416931
+      },
+      "pilot_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.020336987275914806,
+        "nmse_db": -16.917133830924723
+      },
+      "observed_anchor_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.020336987275914806,
+        "nmse_db": -16.917133830924723
+      },
+      "non_pilot_aggregate": {
+        "sample_count": 9000,
+        "nmse_linear": 0.19099132331088187,
+        "nmse_db": -7.189863621962461
+      },
+      "interpolation_q1_q2": {
+        "sample_count": 9000,
+        "nmse_linear": 0.0426531196243854,
+        "nmse_db": -13.700491992887434
+      },
+      "extrapolation_q4_q5": {
+        "sample_count": 9000,
+        "nmse_linear": 0.33932952623565993,
+        "nmse_db": -4.693783492457989
+      },
+      "delta_error": {
+        "sample_count": 9000,
+        "nmse_linear": 0.7683992036845949,
+        "nmse_db": -1.144130938826572
+      },
+      "curvature_error": {
+        "sample_count": 9000,
+        "nmse_linear": 1.00000007427401,
+        "nmse_db": 3.2256791517116483e-07
+      }
+    }
+  }
+}
